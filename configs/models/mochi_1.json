@@ -1,0 +1,24 @@
+{
+  "architecture_flags": {
+    "a": 1,
+    "adaln_chunks": 4,
+    "attn_pool_cond": "mochi",
+    "c": 0,
+    "context_dim": 1536,
+    "context_pre_only": 1,
+    "f": 4,
+    "s": 1
+  },
+  "estimated_parameters": 10027428912,
+  "model": "Mochi-1",
+  "parameter_terms": {
+    "attention_qkvo": 2713190400,
+    "final_layer": 147504,
+    "mlp_ffn": 4510973952,
+    "modulation_adaln": 2802966528,
+    "patch_pos_embed": 150528,
+    "skip_fusion": 0,
+    "text_projection": 0
+  },
+  "reference_parameters": 10027677744
+}

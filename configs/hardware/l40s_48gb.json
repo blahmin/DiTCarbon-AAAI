@@ -1,0 +1,15 @@
+{
+  "display_name": "NVIDIA L40S",
+  "tensor_throughput_fp16_fp32acc_flops_per_s": 362050000000000.0,
+  "tensor_throughput_bf16_fp32acc_flops_per_s": 362050000000000.0,
+  "memory_bandwidth_bytes_per_s": 864000000000.0,
+  "board_power_w": 350,
+  "sm_count": 142,
+  "rt_core_count": 142,
+  "memory_type": "GDDR6",
+  "rated_power_scope": "board",
+  "memory_gb": 48,
+  "chip_area_mm2": 608.4,
+  "cpa_kg_co2_per_cm2": 1.8,
+  "source": "NVIDIA L40S data sheet"
+}

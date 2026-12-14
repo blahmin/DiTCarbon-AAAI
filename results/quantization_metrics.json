@@ -1,0 +1,60 @@
+{
+  "configuration_count": 72,
+  "pair_count": 48,
+  "table_4": [
+    {
+      "cell_count": 9,
+      "device": "A10G",
+      "energy_coverage_percent": 100.0,
+      "energy_mape_percent": 7.003190027617434,
+      "execution_path": "TensorRT",
+      "measured_geometric_energy_ratio": 0.7965061710997406,
+      "pair_count": 6
+    },
+    {
+      "cell_count": 9,
+      "device": "A100",
+      "energy_coverage_percent": 100.0,
+      "energy_mape_percent": 9.387684813608491,
+      "execution_path": "TensorRT",
+      "measured_geometric_energy_ratio": 0.8420190034071937,
+      "pair_count": 6
+    },
+    {
+      "cell_count": 15,
+      "device": "H100",
+      "energy_coverage_percent": 100.0,
+      "energy_mape_percent": 7.368681145879234,
+      "execution_path": "TensorRT",
+      "measured_geometric_energy_ratio": 0.7430195150508104,
+      "pair_count": 10
+    },
+    {
+      "cell_count": 3,
+      "device": "A10G",
+      "energy_coverage_percent": 66.66666666666666,
+      "energy_mape_percent": 20.4350887771218,
+      "execution_path": "eager",
+      "measured_geometric_energy_ratio": 1.4545384168708124,
+      "pair_count": 2
+    },
+    {
+      "cell_count": 21,
+      "device": "A100",
+      "energy_coverage_percent": 61.904761904761905,
+      "energy_mape_percent": 29.373462838507916,
+      "execution_path": "eager",
+      "measured_geometric_energy_ratio": 1.429198135829563,
+      "pair_count": 14
+    },
+    {
+      "cell_count": 15,
+      "device": "H100",
+      "energy_coverage_percent": 53.333333333333336,
+      "energy_mape_percent": 31.552653908726935,
+      "execution_path": "eager",
+      "measured_geometric_energy_ratio": 1.7219991643525556,
+      "pair_count": 10
+    }
+  ]
+}

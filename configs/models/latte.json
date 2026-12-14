@@ -1,0 +1,21 @@
+{
+  "architecture_flags": {
+    "a": 0,
+    "c": 1,
+    "f": 4,
+    "factorized_temporal_blocks": 1,
+    "s": 0
+  },
+  "estimated_parameters": 1056537248,
+  "model": "Latte",
+  "parameter_terms": {
+    "attention_qkvo": 445906944,
+    "final_layer": 36896,
+    "mlp_ffn": 594542592,
+    "modulation_adaln": 9983232,
+    "patch_pos_embed": 19584,
+    "skip_fusion": 0,
+    "text_projection": 6048000
+  },
+  "reference_parameters": 1057246880
+}

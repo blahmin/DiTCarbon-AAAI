@@ -1,0 +1,27 @@
+device:
+  name: V100-PCIE-16GB
+  peak_flops_fp16: 112.0e12
+  peak_flops_fp32: 14.0e12
+  memory_bytes: 16.0e9
+  memory_bandwidth_bytes_per_s: 900.0e9
+  tdp_watts: 250
+
+interconnect:
+  topology: pcie_qpi
+  link_class: pcie_qpi_no_nvlink
+  bw_eff_gbytes_per_s:
+    intra_pair_pix:
+      all_gather: [3.2, 3.2]
+      reduce_scatter: [3.2, 3.2]
+    cross_socket_sys:
+      all_gather: [4.45, 4.45]
+      reduce_scatter: [4.45, 4.45]
+  latency_us:
+    intra_pair_pix: [10.0, 40.0]
+    cross_socket_sys: [20.0, 80.0]
+
+energy:
+  boundary: gpu_only_nvml
+  method_declared: nvml_total_energy_counter
+  prefer_total_energy_counter: true
+  fallback_power_sample_hz: 100

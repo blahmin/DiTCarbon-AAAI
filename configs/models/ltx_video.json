@@ -1,0 +1,20 @@
+{
+  "architecture_flags": {
+    "a": 0,
+    "c": 1,
+    "f": 4,
+    "s": 0
+  },
+  "estimated_parameters": 1922410624,
+  "model": "LTX-Video",
+  "parameter_terms": {
+    "attention_qkvo": 939524096,
+    "final_layer": 262272,
+    "mlp_ffn": 939524096,
+    "modulation_adaln": 30248960,
+    "patch_pos_embed": 264192,
+    "skip_fusion": 0,
+    "text_projection": 12587008
+  },
+  "reference_parameters": 1923385472
+}

@@ -1,0 +1,25 @@
+image:
+  S:
+    target_latent_tokens: 1024
+    batch_per_gpu: 8
+    text_tokens: null            # null => use each model's registry default
+  L:
+    target_latent_tokens: 4096
+    batch_per_gpu: 2
+    text_tokens: null
+
+video:
+  S:
+    spatial_latent_tokens: 256   # ~256^2 spatial on an f8/p2 video model
+    latent_frames: 3             # ~ 9 output frames at v_t=4 (1 + 8//4 = 3)
+    batch_per_gpu: 1
+    text_tokens: null
+  M:
+    spatial_latent_tokens: 256
+    latent_frames: 16
+    batch_per_gpu: 1
+    text_tokens: null
+
+resolver:
+  round_to_multiple_of_patch: true
+  max_rel_token_error: 0.35      # warn (not fail) if achieved tokens drift past this

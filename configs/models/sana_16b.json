@@ -1,0 +1,21 @@
+{
+  "architecture_flags": {
+    "a": 0,
+    "c": 1,
+    "f": 2.5,
+    "ffn_type": "glu_mbconv",
+    "s": 0
+  },
+  "estimated_parameters": 1604236512,
+  "model": "SANA-1.6B",
+  "parameter_terms": {
+    "attention_qkvo": 802816000,
+    "final_layer": 71712,
+    "mlp_ffn": 755104000,
+    "modulation_adaln": 35987840,
+    "patch_pos_embed": 73920,
+    "skip_fusion": 0,
+    "text_projection": 10183040
+  },
+  "reference_parameters": 1604462752
+}

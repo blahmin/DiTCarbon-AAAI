@@ -1,0 +1,17 @@
+{
+  "cell_id": "primary_037",
+  "workload_id": "workload_037",
+  "device": "H100",
+  "model": "FLUX.1-schnell",
+  "media": "image",
+  "height": "1024",
+  "width": "1024",
+  "frames": "1",
+  "steps": "25",
+  "batch": "1",
+  "measured_runtime_s": "4.681564601603895",
+  "measured_denoiser_runtime_s": "4.561113441362977",
+  "measured_energy_wh": "0.8937607291666667",
+  "measured_average_power_w": "687.278484611251",
+  "collection_status": "included"
+}

@@ -1,0 +1,25 @@
+{
+  "configuration_count": 3,
+  "energy": {
+    "bias_percent": -18.740690061218206,
+    "count": 3,
+    "coverage_percent": 100.0,
+    "log_rmse": 0.24166607268154214,
+    "mape_percent": 18.740690061218206,
+    "median_ape_percent": 20.357641045973295,
+    "median_half_width_factor": 1.47632126991175
+  },
+  "energy_interval_covered_count": 3,
+  "hardware": "A100-40GB-PCIe",
+  "runtime": {
+    "bias_percent": 10.700158026125102,
+    "count": 3,
+    "coverage_percent": 66.66666666666666,
+    "log_rmse": 0.15378010743047865,
+    "mape_percent": 15.2440550903762,
+    "median_ape_percent": 14.587027802609054,
+    "median_half_width_factor": 1.238601966819685
+  },
+  "step_energy_mape_percent": 18.740690061218206,
+  "trials_per_configuration": 3
+}

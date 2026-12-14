@@ -1,0 +1,14 @@
+{
+  "model_key": "kandinsky5",
+  "repo": "kandinskylab/Kandinsky-5.0-T2V-Lite-sft-5s-Diffusers",
+  "revision": "c792cccbb6417a349699014250f493e5e9f89eb5",
+  "files": {
+    "model_index.json": "d6ee97f0a032751f8fa35d3aae76e78061782f05a420cfda12cda9ad4c87e6a2",
+    "scheduler/scheduler_config.json": "eaa2d42518883e95cd3b2d32d3360f68f12f6b3a2a8339b14d32bf4abffe951a",
+    "text_encoder/config.json": "7f06b04f260b9c6dfb65c95bb866b8889ac7692e3c8d59f1c8641bec8c2a71a3",
+    "text_encoder_2/config.json": "44132f943b811f9b3bf85974c6a29a77f2a2fffad7c45451f4616b9496ded05c",
+    "transformer/config.json": "c98036bc3982da4b586eeb25ac4ccf48ed8c85b206bb134c63d9e16bfa87c476",
+    "vae/config.json": "8dd1ef5ce49d2a56cdb5ea4c6553244320cd7185918463578c4c08a31f55e50a"
+  },
+  "metadata_only": true
+}

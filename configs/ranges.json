@@ -1,0 +1,202 @@
+{
+  "runtime": {
+    "denoiser": {
+      "efficiency": [
+        0.45,
+        0.75
+      ],
+      "bandwidth_fraction": [
+        0.65,
+        0.85
+      ]
+    },
+    "text_encoder": {
+      "efficiency": [
+        0.35,
+        0.8
+      ],
+      "bandwidth_fraction": [
+        0.55,
+        0.9
+      ]
+    },
+    "vae": {
+      "efficiency": [
+        0.25,
+        0.8
+      ],
+      "bandwidth_fraction": [
+        0.55,
+        0.9
+      ]
+    },
+    "launch_seconds": {
+      "eager": [
+        5e-06,
+        3e-05
+      ],
+      "compiled": [
+        1e-06,
+        8e-06
+      ],
+      "TensorRT": [
+        1e-06,
+        8e-06
+      ]
+    },
+    "attention": {
+      "sm90": [
+        0.3,
+        0.5
+      ],
+      "sm80_low_head_dimension": [
+        0.28,
+        0.5
+      ],
+      "head_dimension_threshold": 128
+    },
+    "convolution_efficiency": [
+      0.15,
+      0.35
+    ],
+    "convolution_operators": [
+      "ffn_inverted",
+      "ffn_dw3x3",
+      "ffn_point"
+    ],
+    "wave_tile": 128,
+    "reference_sm_count": 80
+  },
+  "power": {
+    "near_tdp": [
+      0.9,
+      1.0
+    ],
+    "sub_tdp": [
+      0.55,
+      0.95
+    ],
+    "combined": [
+      0.55,
+      1.0
+    ],
+    "gap": [
+      0.05,
+      0.2
+    ],
+    "density_lower": 0.35,
+    "density_upper": 0.45
+  },
+  "quantization": {
+    "fp16_efficiency": [
+      0.45,
+      0.75
+    ],
+    "int8_efficiency": [
+      0.4,
+      0.72
+    ],
+    "bandwidth_fraction": [
+      0.65,
+      0.85
+    ],
+    "int8_throughput_multiplier": 2.0,
+    "int8_traffic_multiplier": 0.5
+  },
+  "training": {
+    "runtime_efficiency": [
+      0.45,
+      0.75
+    ],
+    "memory_bandwidth_fraction": [
+      0.65,
+      0.85
+    ],
+    "launch_seconds": [
+      5e-06,
+      3e-05
+    ],
+    "memory_power": [
+      0.45,
+      0.8
+    ],
+    "communication_power": [
+      0.1,
+      0.3
+    ],
+    "interconnect": {
+      "two_gpu": {
+        "bandwidth_bytes_per_s": 3200000000.0,
+        "latency_seconds": [
+          1e-05,
+          4e-05
+        ]
+      },
+      "four_gpu": {
+        "bandwidth_bytes_per_s": 4450000000.0,
+        "latency_seconds": [
+          2e-05,
+          8e-05
+        ]
+      }
+    }
+  },
+  "parallelism": {
+    "stage_power_fraction": {
+      "denoiser": [
+        0.5,
+        1.0
+      ],
+      "text_encoder": [
+        0.25,
+        0.85
+      ],
+      "vae": [
+        0.3,
+        0.9
+      ]
+    },
+    "replica_compute_bound_ratio": [
+      1.0,
+      1.05
+    ],
+    "cfg_p2p_bandwidth_bytes_per_s": [
+      11800000000.0,
+      13400000000.0
+    ],
+    "cfg_hop_latency_seconds": [
+      5e-06,
+      2e-05
+    ],
+    "cfg_communication_power_fraction": 0.6,
+    "dtype_bytes": 2,
+    "ddp_gradient_bytes": 2,
+    "ddp_bucket_bytes": 26214400,
+    "ddp_overlap": [
+      0.0,
+      0.5
+    ],
+    "ddp_communication_power_fraction": [
+      0.5,
+      0.75
+    ],
+    "ddp_declared_premium_range": [
+      1.0,
+      1.35
+    ]
+  },
+  "carbon": {
+    "pue": 1.1,
+    "lifetime_years": 5.0,
+    "utilization": 1.0,
+    "gpus_per_node": 8,
+    "other_embodied_fraction": 0.15,
+    "seconds_per_year": 31557600,
+    "cpu_chip_area_mm2": 147,
+    "cpu_cpa_kg_per_cm2": 1.0,
+    "dram_capacity_gb": 256,
+    "dram_cpa_kg_per_gb": 0.4,
+    "ssd_capacity_gb": 2000,
+    "ssd_cpa_kg_per_gb": 0.018
+  }
+}

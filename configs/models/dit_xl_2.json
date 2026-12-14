@@ -1,0 +1,24 @@
+{
+  "architecture_flags": {
+    "a": 1,
+    "c": 0,
+    "f": 4,
+    "patch_size": 2,
+    "s": 0,
+    "text_encoder_params": 0,
+    "vae_spatial_downsample": 8,
+    "vae_temporal_downsample": 1
+  },
+  "estimated_parameters": 674544416,
+  "model": "DiT-XL/2",
+  "parameter_terms": {
+    "attention_qkvo": 148635648,
+    "final_layer": 2693408,
+    "mlp_ffn": 297271296,
+    "modulation_adaln": 225924480,
+    "patch_pos_embed": 19584,
+    "skip_fusion": 0,
+    "text_projection": 0
+  },
+  "reference_parameters": 674834720
+}

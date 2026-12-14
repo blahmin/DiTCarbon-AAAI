@@ -1,0 +1,18 @@
+{
+  "device": "A100",
+  "model": "CogVideoX-2B",
+  "backend": "eager",
+  "batch": "1.0",
+  "g": "2.0",
+  "head_dim": "64.0",
+  "l": "17550.0",
+  "m": "226.0",
+  "measured_energy_J": "11784.916929928673",
+  "measured_runtime_s": "40.44660095214844",
+  "recipe": "fp16",
+  "steps": "25.0",
+  "workload_key": "cog2b_e2e",
+  "fused": "False",
+  "cell_id": "quant_001",
+  "collection_status": "included"
+}

@@ -1,0 +1,200 @@
+{
+  "configuration_count": 15,
+  "family_count": 6,
+  "metrics": {
+    "all": {
+      "energy": {
+        "bias_percent": 3.575656178674508,
+        "count": 15,
+        "coverage_percent": 100.0,
+        "log_rmse": 0.1155781146825355,
+        "mape_percent": 10.767494603825133,
+        "median_ape_percent": 8.196145703654434,
+        "median_half_width_factor": 1.3168947162366516
+      },
+      "runtime": {
+        "bias_percent": 5.225727356718202,
+        "count": 15,
+        "coverage_percent": 93.33333333333333,
+        "log_rmse": 0.1270739627595151,
+        "mape_percent": 11.492486994466846,
+        "median_ape_percent": 10.95030800479192,
+        "median_half_width_factor": 1.2487251537174306
+      }
+    },
+    "image": {
+      "energy": {
+        "bias_percent": 8.191535022678682,
+        "count": 9,
+        "coverage_percent": 100.0,
+        "log_rmse": 0.13055896637137668,
+        "mape_percent": 12.415422070218808,
+        "median_ape_percent": 11.156493427985726,
+        "median_half_width_factor": 1.312830887469954
+      },
+      "runtime": {
+        "bias_percent": 10.187753990205321,
+        "count": 9,
+        "coverage_percent": 88.88888888888889,
+        "log_rmse": 0.15328262833818618,
+        "mape_percent": 14.76532844783582,
+        "median_ape_percent": 12.715237995140782,
+        "median_half_width_factor": 1.2440417069612093
+      }
+    },
+    "video": {
+      "energy": {
+        "bias_percent": -3.3481620873317524,
+        "count": 6,
+        "coverage_percent": 100.0,
+        "log_rmse": 0.08847194998404814,
+        "mape_percent": 8.295603404234624,
+        "median_ape_percent": 7.954391902710573,
+        "median_half_width_factor": 1.3197008991037518
+      },
+      "runtime": {
+        "bias_percent": -2.2173125935124753,
+        "count": 6,
+        "coverage_percent": 100.0,
+        "log_rmse": 0.07159702370296421,
+        "mape_percent": 6.583224814413385,
+        "median_ape_percent": 6.131618184941596,
+        "median_half_width_factor": 1.2510632001180122
+      }
+    }
+  },
+  "per_family": {
+    "Allegro-40x360P": {
+      "count": 2,
+      "energy": {
+        "bias_percent": -9.503738086168662,
+        "count": 2,
+        "coverage_percent": 100.0,
+        "log_rmse": 0.10686458794030279,
+        "mape_percent": 9.503738086168662,
+        "median_ape_percent": 9.503738086168662,
+        "median_half_width_factor": 1.4310367408432447
+      },
+      "media": "video",
+      "runtime": {
+        "bias_percent": -7.069187926947196,
+        "count": 2,
+        "coverage_percent": 100.0,
+        "log_rmse": 0.08514723600995713,
+        "mape_percent": 7.069187926947196,
+        "median_ape_percent": 7.069187926947196,
+        "median_half_width_factor": 1.354921795914108
+      }
+    },
+    "AuraFlow-v0.3": {
+      "count": 3,
+      "energy": {
+        "bias_percent": 14.503261359488429,
+        "count": 3,
+        "coverage_percent": 100.0,
+        "log_rmse": 0.16005006563081692,
+        "mape_percent": 14.503261359488429,
+        "median_ape_percent": 7.458451896326057,
+        "median_half_width_factor": 1.3324198768499864
+      },
+      "media": "image",
+      "runtime": {
+        "bias_percent": 21.54091019675793,
+        "count": 3,
+        "coverage_percent": 66.66666666666666,
+        "log_rmse": 0.21287144488289222,
+        "mape_percent": 21.54091019675793,
+        "median_ape_percent": 13.487239567957232,
+        "median_half_width_factor": 1.262826017181002
+      }
+    },
+    "ERNIE-Image": {
+      "count": 3,
+      "energy": {
+        "bias_percent": 6.957104177672188,
+        "count": 3,
+        "coverage_percent": 100.0,
+        "log_rmse": 0.11334092228378712,
+        "mape_percent": 11.475201930181223,
+        "median_ape_percent": 13.048852730168514,
+        "median_half_width_factor": 1.302710564351222
+      },
+      "media": "image",
+      "runtime": {
+        "bias_percent": 5.7580143905434795,
+        "count": 3,
+        "coverage_percent": 100.0,
+        "log_rmse": 0.11157086730601316,
+        "mape_percent": 11.434697844189321,
+        "median_ape_percent": 12.715237995140782,
+        "median_half_width_factor": 1.2347024714390264
+      }
+    },
+    "EasyAnimate-V5.1-7B": {
+      "count": 2,
+      "energy": {
+        "bias_percent": -7.961910151180901,
+        "count": 2,
+        "coverage_percent": 100.0,
+        "log_rmse": 0.08300993544212669,
+        "mape_percent": 7.961910151180901,
+        "median_ape_percent": 7.961910151180901,
+        "median_half_width_factor": 1.3187697419198643
+      },
+      "media": "video",
+      "runtime": {
+        "bias_percent": -6.131618184941596,
+        "count": 2,
+        "coverage_percent": 100.0,
+        "log_rmse": 0.06343428246238446,
+        "mape_percent": 6.131618184941596,
+        "median_ape_percent": 6.131618184941596,
+        "median_half_width_factor": 1.2504972108198766
+      }
+    },
+    "Kandinsky-5.0-2B-T2V": {
+      "count": 2,
+      "energy": {
+        "bias_percent": 7.421161975354307,
+        "count": 2,
+        "coverage_percent": 100.0,
+        "log_rmse": 0.07191083551303656,
+        "mape_percent": 7.421161975354307,
+        "median_ape_percent": 7.421161975354307,
+        "median_half_width_factor": 1.3144077083256887
+      },
+      "media": "video",
+      "runtime": {
+        "bias_percent": 6.548868331351365,
+        "count": 2,
+        "coverage_percent": 100.0,
+        "log_rmse": 0.0640659146326308,
+        "mape_percent": 6.548868331351365,
+        "median_ape_percent": 6.548868331351365,
+        "median_half_width_factor": 1.245765203951489
+      }
+    },
+    "Z-Image-base": {
+      "count": 3,
+      "energy": {
+        "bias_percent": 3.114239530875429,
+        "count": 3,
+        "coverage_percent": 100.0,
+        "log_rmse": 0.11258216078632761,
+        "mape_percent": 11.267802920986773,
+        "median_ape_percent": 11.156493427985726,
+        "median_half_width_factor": 1.312830887469954
+      },
+      "media": "image",
+      "runtime": {
+        "bias_percent": 3.2643373833145533,
+        "count": 3,
+        "coverage_percent": 100.0,
+        "log_rmse": 0.11280240233630366,
+        "mape_percent": 11.320377302560212,
+        "median_ape_percent": 11.429456809996452,
+        "median_half_width_factor": 1.2440417069612093
+      }
+    }
+  }
+}

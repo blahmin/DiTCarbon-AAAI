@@ -1,0 +1,14 @@
+{
+  "configuration_id": "fsdp_002",
+  "model": "DiT-B/2",
+  "workload": "L",
+  "nproc": "1",
+  "checkpointing": "false",
+  "batch_per_gpu": "2",
+  "latent_tokens": "4096",
+  "text_tokens": "0",
+  "measured_step_ms": "291.3704855986315",
+  "measured_energy_j_per_step": "54.96780333333333",
+  "energy_boundary": "gpu_only_nvml",
+  "collection_status": "included"
+}

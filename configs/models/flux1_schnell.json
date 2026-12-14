@@ -1,0 +1,24 @@
+{
+  "architecture_flags": {
+    "a": 1,
+    "c": 0,
+    "f": 4,
+    "patch_size": 2,
+    "s": 1,
+    "text_encoder_params": 4700000000,
+    "vae_spatial_downsample": 8,
+    "vae_temporal_downsample": 1
+  },
+  "estimated_parameters": 11889291328,
+  "model": "FLUX.1-schnell",
+  "parameter_terms": {
+    "attention_qkvo": 2510290944,
+    "final_layer": 1793378368,
+    "mlp_ffn": 4303355904,
+    "modulation_adaln": 3269480448,
+    "patch_pos_embed": 199680,
+    "skip_fusion": 0,
+    "text_projection": 12585984
+  },
+  "reference_parameters": 11891178560
+}

@@ -1,0 +1,863 @@
+[
+  {
+    "model": "DiT-XL/2-512",
+    "mode": "cfg",
+    "batch": 1,
+    "nproc": 2,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 20,
+    "guidance": 4.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_01"
+    ]
+  },
+  {
+    "model": "DiT-XL/2-512",
+    "mode": "cfg",
+    "batch": 1,
+    "nproc": 1,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 20,
+    "guidance": 4.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_01"
+    ],
+    "primary_id": "primary_132"
+  },
+  {
+    "model": "DiT-XL/2-512",
+    "mode": "cfg",
+    "batch": 4,
+    "nproc": 2,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 20,
+    "guidance": 4.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_02"
+    ]
+  },
+  {
+    "model": "DiT-XL/2-512",
+    "mode": "cfg",
+    "batch": 4,
+    "nproc": 1,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 20,
+    "guidance": 4.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_02"
+    ],
+    "primary_id": "primary_133"
+  },
+  {
+    "model": "SD3-Medium",
+    "mode": "cfg",
+    "batch": 1,
+    "nproc": 2,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_03"
+    ]
+  },
+  {
+    "model": "SD3-Medium",
+    "mode": "cfg",
+    "batch": 1,
+    "nproc": 1,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_03"
+    ]
+  },
+  {
+    "model": "SD3-Medium",
+    "mode": "cfg",
+    "batch": 4,
+    "nproc": 2,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_04"
+    ]
+  },
+  {
+    "model": "SD3-Medium",
+    "mode": "cfg",
+    "batch": 4,
+    "nproc": 1,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_04"
+    ]
+  },
+  {
+    "model": "CogVideoX-2B",
+    "mode": "replica",
+    "batch": 1,
+    "nproc": 2,
+    "height": 480,
+    "width": 720,
+    "frames": 13,
+    "steps": 50,
+    "guidance": 6.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_05"
+    ]
+  },
+  {
+    "model": "CogVideoX-2B",
+    "mode": "replica",
+    "batch": 1,
+    "nproc": 1,
+    "height": 480,
+    "width": 720,
+    "frames": 13,
+    "steps": 50,
+    "guidance": 6.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_05",
+      "parallel_06"
+    ]
+  },
+  {
+    "model": "CogVideoX-2B",
+    "mode": "replica",
+    "batch": 1,
+    "nproc": 4,
+    "height": 480,
+    "width": 720,
+    "frames": 13,
+    "steps": 50,
+    "guidance": 6.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_06"
+    ]
+  },
+  {
+    "model": "DiT-XL/2-512",
+    "mode": "replica",
+    "batch": 1,
+    "nproc": 2,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 20,
+    "guidance": 4.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_07"
+    ]
+  },
+  {
+    "model": "DiT-XL/2-512",
+    "mode": "replica",
+    "batch": 1,
+    "nproc": 1,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 20,
+    "guidance": 4.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_07",
+      "parallel_08"
+    ],
+    "primary_id": "primary_134"
+  },
+  {
+    "model": "DiT-XL/2-512",
+    "mode": "replica",
+    "batch": 1,
+    "nproc": 4,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 20,
+    "guidance": 4.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_08"
+    ]
+  },
+  {
+    "model": "DiT-XL/2-512",
+    "mode": "replica",
+    "batch": 4,
+    "nproc": 2,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 20,
+    "guidance": 4.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_09"
+    ]
+  },
+  {
+    "model": "DiT-XL/2-512",
+    "mode": "replica",
+    "batch": 4,
+    "nproc": 1,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 20,
+    "guidance": 4.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_09",
+      "parallel_10"
+    ],
+    "primary_id": "primary_135"
+  },
+  {
+    "model": "DiT-XL/2-512",
+    "mode": "replica",
+    "batch": 4,
+    "nproc": 4,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 20,
+    "guidance": 4.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_10"
+    ]
+  },
+  {
+    "model": "DiT-XL/2-512",
+    "mode": "replica",
+    "batch": 8,
+    "nproc": 2,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 20,
+    "guidance": 4.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_11"
+    ]
+  },
+  {
+    "model": "DiT-XL/2-512",
+    "mode": "replica",
+    "batch": 8,
+    "nproc": 1,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 20,
+    "guidance": 4.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_11",
+      "parallel_12"
+    ],
+    "primary_id": "primary_136"
+  },
+  {
+    "model": "DiT-XL/2-512",
+    "mode": "replica",
+    "batch": 8,
+    "nproc": 4,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 20,
+    "guidance": 4.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_12"
+    ]
+  },
+  {
+    "model": "PixArt-alpha",
+    "mode": "replica",
+    "batch": 1,
+    "nproc": 2,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 20,
+    "guidance": 4.5,
+    "gens": 4,
+    "comparisons": [
+      "parallel_13"
+    ]
+  },
+  {
+    "model": "PixArt-alpha",
+    "mode": "replica",
+    "batch": 1,
+    "nproc": 1,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 20,
+    "guidance": 4.5,
+    "gens": 4,
+    "comparisons": [
+      "parallel_13",
+      "parallel_14"
+    ]
+  },
+  {
+    "model": "PixArt-alpha",
+    "mode": "replica",
+    "batch": 1,
+    "nproc": 4,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 20,
+    "guidance": 4.5,
+    "gens": 4,
+    "comparisons": [
+      "parallel_14"
+    ]
+  },
+  {
+    "model": "PixArt-alpha",
+    "mode": "replica",
+    "batch": 4,
+    "nproc": 2,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 20,
+    "guidance": 4.5,
+    "gens": 4,
+    "comparisons": [
+      "parallel_15"
+    ]
+  },
+  {
+    "model": "PixArt-alpha",
+    "mode": "replica",
+    "batch": 4,
+    "nproc": 1,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 20,
+    "guidance": 4.5,
+    "gens": 4,
+    "comparisons": [
+      "parallel_15",
+      "parallel_16"
+    ]
+  },
+  {
+    "model": "PixArt-alpha",
+    "mode": "replica",
+    "batch": 4,
+    "nproc": 4,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 20,
+    "guidance": 4.5,
+    "gens": 4,
+    "comparisons": [
+      "parallel_16"
+    ]
+  },
+  {
+    "model": "PixArt-alpha",
+    "mode": "replica",
+    "batch": 8,
+    "nproc": 2,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 20,
+    "guidance": 4.5,
+    "gens": 4,
+    "comparisons": [
+      "parallel_17"
+    ]
+  },
+  {
+    "model": "PixArt-alpha",
+    "mode": "replica",
+    "batch": 8,
+    "nproc": 1,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 20,
+    "guidance": 4.5,
+    "gens": 4,
+    "comparisons": [
+      "parallel_17",
+      "parallel_18"
+    ]
+  },
+  {
+    "model": "PixArt-alpha",
+    "mode": "replica",
+    "batch": 8,
+    "nproc": 4,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 20,
+    "guidance": 4.5,
+    "gens": 4,
+    "comparisons": [
+      "parallel_18"
+    ]
+  },
+  {
+    "model": "SD3-Medium",
+    "mode": "replica",
+    "batch": 1,
+    "nproc": 2,
+    "height": 1024,
+    "width": 1024,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_19"
+    ]
+  },
+  {
+    "model": "SD3-Medium",
+    "mode": "replica",
+    "batch": 1,
+    "nproc": 1,
+    "height": 1024,
+    "width": 1024,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_19",
+      "parallel_20"
+    ]
+  },
+  {
+    "model": "SD3-Medium",
+    "mode": "replica",
+    "batch": 1,
+    "nproc": 4,
+    "height": 1024,
+    "width": 1024,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_20"
+    ]
+  },
+  {
+    "model": "SD3-Medium",
+    "mode": "replica",
+    "batch": 1,
+    "nproc": 2,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_21"
+    ]
+  },
+  {
+    "model": "SD3-Medium",
+    "mode": "replica",
+    "batch": 1,
+    "nproc": 1,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_21",
+      "parallel_22"
+    ]
+  },
+  {
+    "model": "SD3-Medium",
+    "mode": "replica",
+    "batch": 1,
+    "nproc": 4,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_22"
+    ]
+  },
+  {
+    "model": "SD3-Medium",
+    "mode": "replica",
+    "batch": 4,
+    "nproc": 2,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_23"
+    ]
+  },
+  {
+    "model": "SD3-Medium",
+    "mode": "replica",
+    "batch": 4,
+    "nproc": 1,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_23",
+      "parallel_24"
+    ]
+  },
+  {
+    "model": "SD3-Medium",
+    "mode": "replica",
+    "batch": 4,
+    "nproc": 4,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_24"
+    ]
+  },
+  {
+    "model": "SD3-Medium",
+    "mode": "replica",
+    "batch": 8,
+    "nproc": 2,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_25"
+    ]
+  },
+  {
+    "model": "SD3-Medium",
+    "mode": "replica",
+    "batch": 8,
+    "nproc": 1,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_25",
+      "parallel_26"
+    ]
+  },
+  {
+    "model": "SD3-Medium",
+    "mode": "replica",
+    "batch": 8,
+    "nproc": 4,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_26"
+    ]
+  },
+  {
+    "model": "SD3.5-Medium",
+    "mode": "replica",
+    "batch": 1,
+    "nproc": 2,
+    "height": 1024,
+    "width": 1024,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_27"
+    ]
+  },
+  {
+    "model": "SD3.5-Medium",
+    "mode": "replica",
+    "batch": 1,
+    "nproc": 1,
+    "height": 1024,
+    "width": 1024,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_27",
+      "parallel_28"
+    ]
+  },
+  {
+    "model": "SD3.5-Medium",
+    "mode": "replica",
+    "batch": 1,
+    "nproc": 4,
+    "height": 1024,
+    "width": 1024,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_28"
+    ]
+  },
+  {
+    "model": "SD3.5-Medium",
+    "mode": "replica",
+    "batch": 1,
+    "nproc": 2,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_29"
+    ]
+  },
+  {
+    "model": "SD3.5-Medium",
+    "mode": "replica",
+    "batch": 1,
+    "nproc": 1,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_29",
+      "parallel_30"
+    ]
+  },
+  {
+    "model": "SD3.5-Medium",
+    "mode": "replica",
+    "batch": 1,
+    "nproc": 4,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_30"
+    ]
+  },
+  {
+    "model": "SD3.5-Medium",
+    "mode": "replica",
+    "batch": 4,
+    "nproc": 2,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_31"
+    ]
+  },
+  {
+    "model": "SD3.5-Medium",
+    "mode": "replica",
+    "batch": 4,
+    "nproc": 1,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_31",
+      "parallel_32"
+    ]
+  },
+  {
+    "model": "SD3.5-Medium",
+    "mode": "replica",
+    "batch": 4,
+    "nproc": 4,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_32"
+    ]
+  },
+  {
+    "model": "SD3.5-Medium",
+    "mode": "replica",
+    "batch": 8,
+    "nproc": 2,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_33"
+    ]
+  },
+  {
+    "model": "SD3.5-Medium",
+    "mode": "replica",
+    "batch": 8,
+    "nproc": 1,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_33",
+      "parallel_34"
+    ]
+  },
+  {
+    "model": "SD3.5-Medium",
+    "mode": "replica",
+    "batch": 8,
+    "nproc": 4,
+    "height": 512,
+    "width": 512,
+    "frames": 1,
+    "steps": 28,
+    "guidance": 7.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_34"
+    ]
+  },
+  {
+    "model": "Wan2.1-1.3B",
+    "mode": "replica",
+    "batch": 1,
+    "nproc": 2,
+    "height": 480,
+    "width": 832,
+    "frames": 13,
+    "steps": 50,
+    "guidance": 5.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_35"
+    ]
+  },
+  {
+    "model": "Wan2.1-1.3B",
+    "mode": "replica",
+    "batch": 1,
+    "nproc": 1,
+    "height": 480,
+    "width": 832,
+    "frames": 13,
+    "steps": 50,
+    "guidance": 5.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_35",
+      "parallel_36"
+    ]
+  },
+  {
+    "model": "Wan2.1-1.3B",
+    "mode": "replica",
+    "batch": 1,
+    "nproc": 4,
+    "height": 480,
+    "width": 832,
+    "frames": 13,
+    "steps": 50,
+    "guidance": 5.0,
+    "gens": 4,
+    "comparisons": [
+      "parallel_36"
+    ]
+  }
+]

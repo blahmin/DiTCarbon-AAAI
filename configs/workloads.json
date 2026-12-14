@@ -1,0 +1,33 @@
+{
+  "figure_3": {
+    "pue": 1.1,
+    "grid_intensity_g_per_kwh": 373,
+    "workloads": {
+      "sana_512": "primary_048",
+      "sana_1024": "primary_045",
+      "pixart_sigma_1024": "primary_041",
+      "ltx_video_49f": "primary_066"
+    }
+  },
+  "marketplace": {
+    "source_workload_id": "workload_009",
+    "model": "SD3.5-Medium",
+    "height": 1024,
+    "width": 1024,
+    "frames": 1,
+    "steps": 25,
+    "batch_size": 1,
+    "cfg_passes": 2,
+    "text_tokens": 333,
+    "dtype": "fp16",
+    "exec_mode": "eager",
+    "fused_attention": true,
+    "cfg_batch_doubled": true
+  },
+  "parallelism": {
+    "cfg_latent_channels": {
+      "DiT-XL/2-512": 4,
+      "SD3-Medium": 16
+    }
+  }
+}

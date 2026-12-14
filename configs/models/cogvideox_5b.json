@@ -1,0 +1,23 @@
+{
+  "architecture_flags": {
+    "a": 1,
+    "c": 0,
+    "f": 4,
+    "joint_attn": 1,
+    "n_adaln_per_block": 2,
+    "s": 0,
+    "time_embed_dim": 512
+  },
+  "estimated_parameters": 5551403072,
+  "model": "CogVideoX-5B",
+  "parameter_terms": {
+    "attention_qkvo": 1585446912,
+    "final_layer": 196672,
+    "mlp_ffn": 3170893824,
+    "modulation_adaln": 794665984,
+    "patch_pos_embed": 199680,
+    "skip_fusion": 0,
+    "text_projection": 0
+  },
+  "reference_parameters": 5570283072
+}

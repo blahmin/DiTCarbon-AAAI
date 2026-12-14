@@ -1,0 +1,3 @@
+configuration_id,model,workload,nproc,parameters,measured_compute_ms,measured_energy_j_per_step
+ddp_01,DiT-B/2,L,1,127401984,291.37,44.88
+ddp_02,DiT-B/2,L,2,127401984,291.37,91.89

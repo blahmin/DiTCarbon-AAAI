@@ -1,0 +1,17 @@
+{
+  "cell_id": "primary_078",
+  "workload_id": "workload_078",
+  "device": "L40S",
+  "model": "FLUX.1-schnell",
+  "media": "image",
+  "height": "1024",
+  "width": "1024",
+  "frames": "1",
+  "steps": "25",
+  "batch": "1",
+  "measured_runtime_s": "13.15296671539545",
+  "measured_denoiser_runtime_s": "12.93620915338397",
+  "measured_energy_wh": "1.2545324652777778",
+  "measured_average_power_w": "343.3686842462457",
+  "collection_status": "included"
+}

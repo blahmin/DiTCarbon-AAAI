@@ -1,0 +1,13 @@
+{
+  "configuration_id": "parallel_01",
+  "arm": "cfg",
+  "model": "DiT-XL/2-512",
+  "batch": "1",
+  "nproc": "2",
+  "height": "512",
+  "measured_energy_j_per_output_n1": "251.23075",
+  "measured_energy_j_per_output_n": "336.48675537109375",
+  "workload_n1_id": "cfg_dit_xl_2_512_b1_n1",
+  "workload_n_id": "cfg_dit_xl_2_512_b1_n2",
+  "collection_status": "included"
+}

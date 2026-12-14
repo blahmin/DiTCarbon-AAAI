@@ -1,0 +1,3 @@
+configuration_id,model,workload,nproc,checkpointing,batch_per_gpu,latent_tokens,text_tokens,measured_step_ms,measured_energy_j_per_step,energy_boundary
+fsdp_001,CogVideoX-2B,S,4,false,1,768,226,1133.2597297941645,337.37953125,gpu_only_nvml
+fsdp_002,DiT-B/2,L,1,false,2,4096,0,291.3704855986315,54.96780333333333,gpu_only_nvml

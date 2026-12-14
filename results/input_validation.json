@@ -1,0 +1,8 @@
+{
+  "dependencies": [
+    "NumPy",
+    "scikit-learn",
+    "Matplotlib"
+  ],
+  "validated": true
+}

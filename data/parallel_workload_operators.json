@@ -1,0 +1,770 @@
+{
+  "cfg_dit_xl_2_512_b1_n1": {
+    "batch_size": 1,
+    "cfg_batch_doubled": true,
+    "cfg_passes": 2,
+    "dtype": "fp16",
+    "frames": 1,
+    "fused_attention": true,
+    "hardware_id": "V100",
+    "head_dim": 72,
+    "height": 512,
+    "latent_tokens": 1024,
+    "model": "DiT-XL/2-512",
+    "operators": [
+      {
+        "F": 0,
+        "Q": 14155776,
+        "count": 560,
+        "name": "resid1"
+      },
+      {
+        "F": 0,
+        "Q": 14155776,
+        "count": 560,
+        "name": "resid2"
+      },
+      {
+        "F": 0,
+        "Q": 37748736,
+        "count": 560,
+        "name": "gelu"
+      },
+      {
+        "F": 0,
+        "Q": 9437184,
+        "count": 560,
+        "name": "ln1"
+      },
+      {
+        "F": 0,
+        "Q": 9437184,
+        "count": 560,
+        "name": "ln2"
+      },
+      {
+        "F": 16307453952,
+        "M": 2048,
+        "N": 3456,
+        "Q": 26836992,
+        "count": 560,
+        "name": "qkv"
+      },
+      {
+        "F": 21743271936,
+        "M": 2048,
+        "N": 1152,
+        "Q": 34209792,
+        "count": 560,
+        "name": "mlp_down"
+      },
+      {
+        "F": 21743271936,
+        "M": 2048,
+        "N": 4608,
+        "Q": 34209792,
+        "count": 560,
+        "name": "mlp_up"
+      },
+      {
+        "F": 31850496,
+        "Q": 15957504,
+        "count": 560,
+        "name": "adaln"
+      },
+      {
+        "F": 5435817984,
+        "M": 2048,
+        "N": 1152,
+        "Q": 12091392,
+        "count": 560,
+        "name": "o_proj"
+      },
+      {
+        "F": 9663676416,
+        "Q": 18874368,
+        "count": 560,
+        "name": "attn_fused"
+      }
+    ],
+    "output_divisor": 1,
+    "runtime_model": "DiT-XL/2-512",
+    "steps": 20,
+    "text_encoder_parameters": 0,
+    "text_tokens": 0,
+    "width": 512,
+    "workload_id": "cfg_dit_xl_2_512_b1_n1"
+  },
+  "cfg_dit_xl_2_512_b1_n2": {
+    "batch_size": 1,
+    "cfg_batch_doubled": true,
+    "cfg_passes": 1,
+    "dtype": "fp16",
+    "frames": 1,
+    "fused_attention": true,
+    "hardware_id": "V100",
+    "head_dim": 72,
+    "height": 512,
+    "latent_tokens": 1024,
+    "model": "DiT-XL/2-512",
+    "operators": [
+      {
+        "F": 0,
+        "Q": 18874368,
+        "count": 560,
+        "name": "gelu"
+      },
+      {
+        "F": 0,
+        "Q": 4718592,
+        "count": 560,
+        "name": "ln1"
+      },
+      {
+        "F": 0,
+        "Q": 4718592,
+        "count": 560,
+        "name": "ln2"
+      },
+      {
+        "F": 0,
+        "Q": 7077888,
+        "count": 560,
+        "name": "resid1"
+      },
+      {
+        "F": 0,
+        "Q": 7077888,
+        "count": 560,
+        "name": "resid2"
+      },
+      {
+        "F": 10871635968,
+        "M": 1024,
+        "N": 1152,
+        "Q": 22413312,
+        "count": 560,
+        "name": "mlp_down"
+      },
+      {
+        "F": 10871635968,
+        "M": 1024,
+        "N": 4608,
+        "Q": 22413312,
+        "count": 560,
+        "name": "mlp_up"
+      },
+      {
+        "F": 15925248,
+        "Q": 15941376,
+        "count": 560,
+        "name": "adaln"
+      },
+      {
+        "F": 2717908992,
+        "M": 1024,
+        "N": 1152,
+        "Q": 7372800,
+        "count": 560,
+        "name": "o_proj"
+      },
+      {
+        "F": 4831838208,
+        "Q": 9437184,
+        "count": 560,
+        "name": "attn_fused"
+      },
+      {
+        "F": 8153726976,
+        "M": 1024,
+        "N": 3456,
+        "Q": 17399808,
+        "count": 560,
+        "name": "qkv"
+      }
+    ],
+    "output_divisor": 1,
+    "runtime_model": "DiT-XL/2-512",
+    "steps": 20,
+    "text_encoder_parameters": 0,
+    "text_tokens": 0,
+    "width": 512,
+    "workload_id": "cfg_dit_xl_2_512_b1_n2"
+  },
+  "cfg_dit_xl_2_512_b4_n1": {
+    "batch_size": 4,
+    "cfg_batch_doubled": true,
+    "cfg_passes": 2,
+    "dtype": "fp16",
+    "frames": 1,
+    "fused_attention": true,
+    "hardware_id": "V100",
+    "head_dim": 72,
+    "height": 512,
+    "latent_tokens": 1024,
+    "model": "DiT-XL/2-512",
+    "operators": [
+      {
+        "F": 0,
+        "Q": 150994944,
+        "count": 560,
+        "name": "gelu"
+      },
+      {
+        "F": 0,
+        "Q": 37748736,
+        "count": 560,
+        "name": "ln1"
+      },
+      {
+        "F": 0,
+        "Q": 37748736,
+        "count": 560,
+        "name": "ln2"
+      },
+      {
+        "F": 0,
+        "Q": 56623104,
+        "count": 560,
+        "name": "resid1"
+      },
+      {
+        "F": 0,
+        "Q": 56623104,
+        "count": 560,
+        "name": "resid2"
+      },
+      {
+        "F": 127401984,
+        "Q": 16054272,
+        "count": 560,
+        "name": "adaln"
+      },
+      {
+        "F": 21743271936,
+        "M": 8192,
+        "N": 1152,
+        "Q": 40402944,
+        "count": 560,
+        "name": "o_proj"
+      },
+      {
+        "F": 38654705664,
+        "Q": 75497472,
+        "count": 560,
+        "name": "attn_fused"
+      },
+      {
+        "F": 65229815808,
+        "M": 8192,
+        "N": 3456,
+        "Q": 83460096,
+        "count": 560,
+        "name": "qkv"
+      },
+      {
+        "F": 86973087744,
+        "M": 8192,
+        "N": 1152,
+        "Q": 104988672,
+        "count": 560,
+        "name": "mlp_down"
+      },
+      {
+        "F": 86973087744,
+        "M": 8192,
+        "N": 4608,
+        "Q": 104988672,
+        "count": 560,
+        "name": "mlp_up"
+      }
+    ],
+    "output_divisor": 1,
+    "runtime_model": "DiT-XL/2-512",
+    "steps": 20,
+    "text_encoder_parameters": 0,
+    "text_tokens": 0,
+    "width": 512,
+    "workload_id": "cfg_dit_xl_2_512_b4_n1"
+  },
+  "cfg_dit_xl_2_512_b4_n2": {
+    "batch_size": 4,
+    "cfg_batch_doubled": true,
+    "cfg_passes": 1,
+    "dtype": "fp16",
+    "frames": 1,
+    "fused_attention": true,
+    "hardware_id": "V100",
+    "head_dim": 72,
+    "height": 512,
+    "latent_tokens": 1024,
+    "model": "DiT-XL/2-512",
+    "operators": [
+      {
+        "F": 0,
+        "Q": 18874368,
+        "count": 560,
+        "name": "ln1"
+      },
+      {
+        "F": 0,
+        "Q": 18874368,
+        "count": 560,
+        "name": "ln2"
+      },
+      {
+        "F": 0,
+        "Q": 28311552,
+        "count": 560,
+        "name": "resid1"
+      },
+      {
+        "F": 0,
+        "Q": 28311552,
+        "count": 560,
+        "name": "resid2"
+      },
+      {
+        "F": 0,
+        "Q": 75497472,
+        "count": 560,
+        "name": "gelu"
+      },
+      {
+        "F": 10871635968,
+        "M": 4096,
+        "N": 1152,
+        "Q": 21528576,
+        "count": 560,
+        "name": "o_proj"
+      },
+      {
+        "F": 19327352832,
+        "Q": 37748736,
+        "count": 560,
+        "name": "attn_fused"
+      },
+      {
+        "F": 32614907904,
+        "M": 4096,
+        "N": 3456,
+        "Q": 45711360,
+        "count": 560,
+        "name": "qkv"
+      },
+      {
+        "F": 43486543872,
+        "M": 4096,
+        "N": 1152,
+        "Q": 57802752,
+        "count": 560,
+        "name": "mlp_down"
+      },
+      {
+        "F": 43486543872,
+        "M": 4096,
+        "N": 4608,
+        "Q": 57802752,
+        "count": 560,
+        "name": "mlp_up"
+      },
+      {
+        "F": 63700992,
+        "Q": 15989760,
+        "count": 560,
+        "name": "adaln"
+      }
+    ],
+    "output_divisor": 1,
+    "runtime_model": "DiT-XL/2-512",
+    "steps": 20,
+    "text_encoder_parameters": 0,
+    "text_tokens": 0,
+    "width": 512,
+    "workload_id": "cfg_dit_xl_2_512_b4_n2"
+  },
+  "cfg_sd3_medium_b1_n1": {
+    "batch_size": 1,
+    "cfg_batch_doubled": true,
+    "cfg_passes": 2,
+    "dtype": "fp16",
+    "frames": 1,
+    "fused_attention": true,
+    "hardware_id": "V100",
+    "head_dim": 64,
+    "height": 512,
+    "latent_tokens": 1024,
+    "model": "SD3-Medium",
+    "operators": [
+      {
+        "F": 0,
+        "Q": 16674816,
+        "count": 672,
+        "name": "ln1"
+      },
+      {
+        "F": 0,
+        "Q": 16674816,
+        "count": 672,
+        "name": "ln2"
+      },
+      {
+        "F": 0,
+        "Q": 25012224,
+        "count": 672,
+        "name": "resid1"
+      },
+      {
+        "F": 0,
+        "Q": 25012224,
+        "count": 672,
+        "name": "resid2"
+      },
+      {
+        "F": 0,
+        "Q": 66699264,
+        "count": 672,
+        "name": "gelu"
+      },
+      {
+        "F": 113246208,
+        "Q": 28354560,
+        "count": 672,
+        "name": "adaln"
+      },
+      {
+        "F": 12806258688,
+        "M": 2714,
+        "N": 1536,
+        "Q": 21393408,
+        "count": 672,
+        "name": "o_proj"
+      },
+      {
+        "F": 22627725312,
+        "Q": 33349632,
+        "count": 672,
+        "name": "attn_fused"
+      },
+      {
+        "F": 38418776064,
+        "M": 2714,
+        "N": 4608,
+        "Q": 47505408,
+        "count": 672,
+        "name": "qkv"
+      },
+      {
+        "F": 51225034752,
+        "M": 2714,
+        "N": 1536,
+        "Q": 60561408,
+        "count": 672,
+        "name": "mlp_down"
+      },
+      {
+        "F": 51225034752,
+        "M": 2714,
+        "N": 6144,
+        "Q": 60561408,
+        "count": 672,
+        "name": "mlp_up"
+      }
+    ],
+    "output_divisor": 1,
+    "runtime_model": "SD3-Medium",
+    "steps": 28,
+    "text_encoder_parameters": 4700000000,
+    "text_tokens": 333,
+    "width": 512,
+    "workload_id": "cfg_sd3_medium_b1_n1"
+  },
+  "cfg_sd3_medium_b1_n2": {
+    "batch_size": 1,
+    "cfg_batch_doubled": true,
+    "cfg_passes": 1,
+    "dtype": "fp16",
+    "frames": 1,
+    "fused_attention": true,
+    "hardware_id": "V100",
+    "head_dim": 64,
+    "height": 512,
+    "latent_tokens": 1024,
+    "model": "SD3-Medium",
+    "operators": [
+      {
+        "F": 0,
+        "Q": 12506112,
+        "count": 672,
+        "name": "resid1"
+      },
+      {
+        "F": 0,
+        "Q": 12506112,
+        "count": 672,
+        "name": "resid2"
+      },
+      {
+        "F": 0,
+        "Q": 33349632,
+        "count": 672,
+        "name": "gelu"
+      },
+      {
+        "F": 0,
+        "Q": 8337408,
+        "count": 672,
+        "name": "ln1"
+      },
+      {
+        "F": 0,
+        "Q": 8337408,
+        "count": 672,
+        "name": "ln2"
+      },
+      {
+        "F": 11313862656,
+        "Q": 16674816,
+        "count": 672,
+        "name": "attn_fused"
+      },
+      {
+        "F": 19209388032,
+        "M": 1357,
+        "N": 4608,
+        "Q": 30830592,
+        "count": 672,
+        "name": "qkv"
+      },
+      {
+        "F": 25612517376,
+        "M": 1357,
+        "N": 1536,
+        "Q": 39717888,
+        "count": 672,
+        "name": "mlp_down"
+      },
+      {
+        "F": 25612517376,
+        "M": 1357,
+        "N": 6144,
+        "Q": 39717888,
+        "count": 672,
+        "name": "mlp_up"
+      },
+      {
+        "F": 56623104,
+        "Q": 28333056,
+        "count": 672,
+        "name": "adaln"
+      },
+      {
+        "F": 6403129344,
+        "M": 1357,
+        "N": 1536,
+        "Q": 13056000,
+        "count": 672,
+        "name": "o_proj"
+      }
+    ],
+    "output_divisor": 1,
+    "runtime_model": "SD3-Medium",
+    "steps": 28,
+    "text_encoder_parameters": 4700000000,
+    "text_tokens": 333,
+    "width": 512,
+    "workload_id": "cfg_sd3_medium_b1_n2"
+  },
+  "cfg_sd3_medium_b4_n1": {
+    "batch_size": 4,
+    "cfg_batch_doubled": true,
+    "cfg_passes": 2,
+    "dtype": "fp16",
+    "frames": 1,
+    "fused_attention": true,
+    "hardware_id": "V100",
+    "head_dim": 64,
+    "height": 512,
+    "latent_tokens": 1024,
+    "model": "SD3-Medium",
+    "operators": [
+      {
+        "F": 0,
+        "Q": 100048896,
+        "count": 672,
+        "name": "resid1"
+      },
+      {
+        "F": 0,
+        "Q": 100048896,
+        "count": 672,
+        "name": "resid2"
+      },
+      {
+        "F": 0,
+        "Q": 266797056,
+        "count": 672,
+        "name": "gelu"
+      },
+      {
+        "F": 0,
+        "Q": 66699264,
+        "count": 672,
+        "name": "ln1"
+      },
+      {
+        "F": 0,
+        "Q": 66699264,
+        "count": 672,
+        "name": "ln2"
+      },
+      {
+        "F": 153675104256,
+        "M": 10856,
+        "N": 4608,
+        "Q": 147554304,
+        "count": 672,
+        "name": "qkv"
+      },
+      {
+        "F": 204900139008,
+        "M": 10856,
+        "N": 1536,
+        "Q": 185622528,
+        "count": 672,
+        "name": "mlp_down"
+      },
+      {
+        "F": 204900139008,
+        "M": 10856,
+        "N": 6144,
+        "Q": 185622528,
+        "count": 672,
+        "name": "mlp_up"
+      },
+      {
+        "F": 452984832,
+        "Q": 28483584,
+        "count": 672,
+        "name": "adaln"
+      },
+      {
+        "F": 51225034752,
+        "M": 10856,
+        "N": 1536,
+        "Q": 71417856,
+        "count": 672,
+        "name": "o_proj"
+      },
+      {
+        "F": 90510901248,
+        "Q": 133398528,
+        "count": 672,
+        "name": "attn_fused"
+      }
+    ],
+    "output_divisor": 1,
+    "runtime_model": "SD3-Medium",
+    "steps": 28,
+    "text_encoder_parameters": 4700000000,
+    "text_tokens": 333,
+    "width": 512,
+    "workload_id": "cfg_sd3_medium_b4_n1"
+  },
+  "cfg_sd3_medium_b4_n2": {
+    "batch_size": 4,
+    "cfg_batch_doubled": true,
+    "cfg_passes": 1,
+    "dtype": "fp16",
+    "frames": 1,
+    "fused_attention": true,
+    "hardware_id": "V100",
+    "head_dim": 64,
+    "height": 512,
+    "latent_tokens": 1024,
+    "model": "SD3-Medium",
+    "operators": [
+      {
+        "F": 0,
+        "Q": 133398528,
+        "count": 672,
+        "name": "gelu"
+      },
+      {
+        "F": 0,
+        "Q": 33349632,
+        "count": 672,
+        "name": "ln1"
+      },
+      {
+        "F": 0,
+        "Q": 33349632,
+        "count": 672,
+        "name": "ln2"
+      },
+      {
+        "F": 0,
+        "Q": 50024448,
+        "count": 672,
+        "name": "resid1"
+      },
+      {
+        "F": 0,
+        "Q": 50024448,
+        "count": 672,
+        "name": "resid2"
+      },
+      {
+        "F": 102450069504,
+        "M": 5428,
+        "N": 1536,
+        "Q": 102248448,
+        "count": 672,
+        "name": "mlp_down"
+      },
+      {
+        "F": 102450069504,
+        "M": 5428,
+        "N": 6144,
+        "Q": 102248448,
+        "count": 672,
+        "name": "mlp_up"
+      },
+      {
+        "F": 226492416,
+        "Q": 28397568,
+        "count": 672,
+        "name": "adaln"
+      },
+      {
+        "F": 25612517376,
+        "M": 5428,
+        "N": 1536,
+        "Q": 38068224,
+        "count": 672,
+        "name": "o_proj"
+      },
+      {
+        "F": 45255450624,
+        "Q": 66699264,
+        "count": 672,
+        "name": "attn_fused"
+      },
+      {
+        "F": 76837552128,
+        "M": 5428,
+        "N": 4608,
+        "Q": 80855040,
+        "count": 672,
+        "name": "qkv"
+      }
+    ],
+    "output_divisor": 1,
+    "runtime_model": "SD3-Medium",
+    "steps": 28,
+    "text_encoder_parameters": 4700000000,
+    "text_tokens": 333,
+    "width": 512,
+    "workload_id": "cfg_sd3_medium_b4_n2"
+  }
+}

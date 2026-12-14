@@ -1,0 +1,24 @@
+{
+  "architecture_flags": {
+    "a": 0,
+    "c": 1,
+    "f": 4,
+    "patch_size": 2,
+    "s": 0,
+    "text_encoder_params": 4700000000,
+    "vae_spatial_downsample": 8,
+    "vae_temporal_downsample": 1
+  },
+  "estimated_parameters": 610436768,
+  "model": "PixArt-Sigma",
+  "parameter_terms": {
+    "attention_qkvo": 297271296,
+    "final_layer": 36896,
+    "mlp_ffn": 297271296,
+    "modulation_adaln": 9789696,
+    "patch_pos_embed": 19584,
+    "skip_fusion": 0,
+    "text_projection": 6048000
+  },
+  "reference_parameters": 610856096
+}

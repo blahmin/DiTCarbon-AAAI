@@ -1,0 +1,13 @@
+{
+  "model_key": "zimage",
+  "repo": "Tongyi-MAI/Z-Image",
+  "revision": "04cc4abb7c5069926f75c9bfde9ef43d49423021",
+  "files": {
+    "model_index.json": "e2d142e201615b83feab01664b84c435ab5a18c67ca86a814948da0bcea86436",
+    "scheduler/scheduler_config.json": "a0d72fbd1ea9a3aa3712e50438d5f47112b3f792ec27a860fc82d796e22b6c4d",
+    "text_encoder/config.json": "d6ee6bfce164a75d822f4e4635e6a5911816dbf4e6cc14f32397b9741741435f",
+    "transformer/config.json": "2cf1166cbc4a597de70c8f6ee9bc5e792a43a3eceb0ec0a2a3cd30591142443c",
+    "vae/config.json": "ad6f0acb584ceb3d136d1e32b684dec65db24bffe9223df2bac0b45539d4e6b5"
+  },
+  "metadata_only": true
+}

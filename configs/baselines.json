@@ -1,0 +1,12 @@
+{
+  "mlco2_power_w": {
+    "A100": 250,
+    "A10G": 150,
+    "H100": 700,
+    "L40S": 350,
+    "V100": 300
+  },
+  "mlco2_source": "MLCO2 Impact GPU table",
+  "ridge_inner_folds": 5,
+  "ridge_random_seed": 7
+}

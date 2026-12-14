@@ -1,0 +1,17 @@
+{
+  "model_key": "aura",
+  "repo": "fal/AuraFlow-v0.3",
+  "revision": "2cd8588f04c886002be4571697d84654a50e3af3",
+  "files": {
+    "model_index.json": "7ffee10ae3277f136a341bac357405d615961f7c949f7c2e231075f8c7d18541",
+    "scheduler/scheduler_config.json": "484263e607c38c2940d914d53fbf80c6391e180009846689bb2da970d5605f14",
+    "text_encoder/config.json": "0dc0b7e699d1b5ac23a1d84a3b19c564326a0366210e20ae102db6f8edc08638",
+    "transformer/config.json": "f80724bd8e8ba2ee0d723c1eb68589bc6d497b2a247af11c23043eb791f7a562",
+    "vae/config.json": "2c68b5a126afda6ddd84ca7ed0eb8d5e9e5e6ca0ad3cd658d13ca3ed864fdd9e"
+  },
+  "metadata_only": true,
+  "upstream_sha256_before_sanitization": {
+    "text_encoder/config.json": "4fd2fce0b91e37ddfd44b4afec50a4bb8a433e348d15c30e4c412e9556490edc",
+    "vae/config.json": "bf2daa82c70fb8437853a3e9cd901c775a3f7a9af9b49227663ad86e93be3bc7"
+  }
+}

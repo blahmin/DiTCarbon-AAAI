@@ -1,0 +1,15 @@
+{
+  "display_name": "NVIDIA A100 80GB PCIe",
+  "tensor_throughput_fp16_fp32acc_flops_per_s": 312000000000000.0,
+  "tensor_throughput_bf16_fp32acc_flops_per_s": 312000000000000.0,
+  "memory_bandwidth_bytes_per_s": 1935000000000.0,
+  "board_power_w": 300,
+  "sm_count": 108,
+  "rt_core_count": 0,
+  "memory_type": "HBM2e",
+  "rated_power_scope": "board",
+  "memory_gb": 80,
+  "chip_area_mm2": 826,
+  "cpa_kg_co2_per_cm2": 1.6,
+  "source": "NVIDIA A100 data sheet"
+}

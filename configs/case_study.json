@@ -1,0 +1,15 @@
+{
+  "snapshot_date": "2026-07-22",
+  "pue": 1.1,
+  "cross_gpu_classes": [
+    "H100",
+    "A100",
+    "L40S"
+  ],
+  "controlled_region_gpu": "L40S",
+  "controlled_region_countries": [
+    "Japan",
+    "Taiwan",
+    "Slovenia"
+  ]
+}

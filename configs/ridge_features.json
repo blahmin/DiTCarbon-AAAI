@@ -1,0 +1,37 @@
+{
+  "alphas": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1,
+    10,
+    100
+  ],
+  "feature_names": [
+    "log_total_flops",
+    "log_parameter_count",
+    "log_latent_tokens",
+    "log1p_text_tokens",
+    "log_batch_size",
+    "log_denoising_steps",
+    "log_guidance_passes",
+    "log_frame_count",
+    "precision_fp16",
+    "precision_bf16",
+    "log_peak_tensor_throughput",
+    "log_memory_bandwidth",
+    "log_tdp",
+    "log_sm_count",
+    "arch_dual_stream",
+    "arch_cross_attention",
+    "arch_per_block_adaln",
+    "log_mlp_expansion",
+    "arch_joint_attention",
+    "arch_linear_attention",
+    "arch_factorized_temporal",
+    "media_video",
+    "fused_attention",
+    "cfg_batch_doubled"
+  ]
+}

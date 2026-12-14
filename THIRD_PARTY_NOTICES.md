@@ -1,0 +1,50 @@
+# Third-party notices and attribution
+
+The root MIT notice covers author-owned code. LICENSE-DATA covers the authors’ measurements and original derived data under CC BY 4.0. Third-party material retains its own terms. This inventory records provenance and does not grant redistribution rights.
+
+## Model configurations
+
+The package distributes the authors’ parameter terms, model flags, operator counts and stage inputs. It excludes upstream model files, including configuration snapshots, weights, encoders, VAEs and tokenizers. The terms below identify sources and access conditions for independent collection. They do not relicense the authors’ measurements or grant rights to upstream files.
+
+The twelve parameter checks use the following sources. To inspect a model, use the linked revision and its transformer configuration after satisfying the provider’s access conditions. DiT-XL/2 uses the 256 variant for the parameter check and 512 for inference.
+
+| File | Hugging Face source at revision | Upstream terms |
+|---|---|---|
+| cogvideox_2b.json | [THUDM/CogVideoX-2b](https://huggingface.co/THUDM/CogVideoX-2b/tree/1137dacfc2c9c012bed6a0793f4ecf2ca8e7ba01) `1137dacfc2c9c012bed6a0793f4ecf2ca8e7ba01` | Apache-2.0 |
+| cogvideox_5b.json | [THUDM/CogVideoX-5b](https://huggingface.co/THUDM/CogVideoX-5b/tree/8fc5b281006c82b82d34fd2543d2f0ebb4e7e321) `8fc5b281006c82b82d34fd2543d2f0ebb4e7e321` | CogVideoX License |
+| dit_xl_2.json | [facebook/DiT-XL-2-256](https://huggingface.co/facebook/DiT-XL-2-256/tree/eab87f77abd5aef071a632f08807fbaab0b704d0) `eab87f77abd5aef071a632f08807fbaab0b704d0` | CC BY-NC 4.0 |
+| flux1_schnell.json | [black-forest-labs/FLUX.1-schnell](https://huggingface.co/black-forest-labs/FLUX.1-schnell/tree/741f7c3ce8b383c54771c7003378a50191e9efe9) `741f7c3ce8b383c54771c7003378a50191e9efe9` | Apache-2.0 |
+| latte.json | [maxin-cn/Latte-1](https://huggingface.co/maxin-cn/Latte-1/tree/0653024365272f061fc44d1078134df22842b687) `0653024365272f061fc44d1078134df22842b687` | Apache-2.0 |
+| ltx_video.json | [Lightricks/LTX-Video](https://huggingface.co/Lightricks/LTX-Video/tree/8984fa25007f376c1a299016d0957a37a2f797bb) `8984fa25007f376c1a299016d0957a37a2f797bb` | LTXV version-specific terms |
+| mochi_1.json | [genmo/mochi-1-preview](https://huggingface.co/genmo/mochi-1-preview/tree/14be5fcea23095ed330cb214647916a451e38b6e) `14be5fcea23095ed330cb214647916a451e38b6e` | Apache-2.0 (current card only) |
+| pixart_sigma.json | [PixArt-alpha/PixArt-Sigma-XL-2-1024-MS](https://huggingface.co/PixArt-alpha/PixArt-Sigma-XL-2-1024-MS/tree/e102b3591cc82e97071b8b4cb90d834d0c487207) `e102b3591cc82e97071b8b4cb90d834d0c487207` | OpenRAIL++ |
+| sana_16b.json | [Efficient-Large-Model/Sana_1600M_1024px_diffusers](https://huggingface.co/Efficient-Large-Model/Sana_1600M_1024px_diffusers/tree/d1b54936033cd7d45410ecadd692c5c502a19a38) `d1b54936033cd7d45410ecadd692c5c502a19a38` | NVIDIA License |
+| sd3_medium.json | [stabilityai/stable-diffusion-3-medium-diffusers](https://huggingface.co/stabilityai/stable-diffusion-3-medium-diffusers/tree/ea42f8cef0f178587cf766dc8129abd379c90671) `ea42f8cef0f178587cf766dc8129abd379c90671` | Stability terms (gated) |
+| sd35_medium.json | [stabilityai/stable-diffusion-3.5-medium](https://huggingface.co/stabilityai/stable-diffusion-3.5-medium/tree/b940f670f0eda2d07fbb75229e779da1ad11eb80) `b940f670f0eda2d07fbb75229e779da1ad11eb80` | Stability terms (gated) |
+| wan21_13b.json | [Wan-AI/Wan2.1-T2V-1.3B-Diffusers](https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B-Diffusers/tree/0fad780a534b6463e45facd96134c9f345acfa5b) `0fad780a534b6463e45facd96134c9f345acfa5b` | Apache-2.0 |
+
+The six `collection/heldout_families/prediction_configs/` manifests identify the exact external files and revisions for optional graph tracing. The [collection instructions](collection/README.md) retrieve them through the original providers. The `files` hashes cover graph inputs after local preparation. For three files the original hashes under `upstream_sha256_before_sanitization` precede removal of `_name_or_path` in temporary copies. All other bytes remain unchanged.
+
+| Directory | Hugging Face source at revision | Model card | Encoder and VAE components | Locally sanitized files |
+|---|---|---|---|---|
+| allegro | [rhymes-ai/Allegro-T2V-40x360P](https://huggingface.co/rhymes-ai/Allegro-T2V-40x360P/tree/e4838253f58e0b445e4c8f5cb2b052780c35089d) `e4838253f58e0b445e4c8f5cb2b052780c35089d` | Apache-2.0 | T5 / Allegro | text_encoder/config.json |
+| aura | [fal/AuraFlow-v0.3](https://huggingface.co/fal/AuraFlow-v0.3/tree/2cd8588f04c886002be4571697d84654a50e3af3) `2cd8588f04c886002be4571697d84654a50e3af3` | Apache-2.0 | UMT5 / AutoencoderKL | text_encoder/config.json, vae/config.json |
+| easyanimate | [alibaba-pai/EasyAnimateV5.1-7b-zh-diffusers](https://huggingface.co/alibaba-pai/EasyAnimateV5.1-7b-zh-diffusers/tree/f605a9340b46e725da4c1953dc891884dd694314) `f605a9340b46e725da4c1953dc891884dd694314` | Apache-2.0 | Qwen2-VL / Magvit | None |
+| ernie | [baidu/ERNIE-Image](https://huggingface.co/baidu/ERNIE-Image/tree/5346b31d68c9c23758ba56ef8be5e9dc174c7f99) `5346b31d68c9c23758ba56ef8be5e9dc174c7f99` | Apache-2.0 | Mistral3 / Flux2 | None |
+| kandinsky5 | [kandinskylab/Kandinsky-5.0-T2V-Lite-sft-5s-Diffusers](https://huggingface.co/kandinskylab/Kandinsky-5.0-T2V-Lite-sft-5s-Diffusers/tree/c792cccbb6417a349699014250f493e5e9f89eb5) `c792cccbb6417a349699014250f493e5e9f89eb5` | MIT | Qwen2.5-VL and CLIP / HunyuanVideo | None |
+| zimage | [Tongyi-MAI/Z-Image](https://huggingface.co/Tongyi-MAI/Z-Image/tree/04cc4abb7c5069926f75c9bfde9ef43d49423021) `04cc4abb7c5069926f75c9bfde9ef43d49423021` | Apache-2.0 | Qwen3 / AutoencoderKL (Flux reference) | None |
+
+[License texts](collection/licenses/) include Apache 2.0, the ERNIE-Image text (Copyright (c) 2025 Baidu, Inc. All Rights Reserved.), CogVideoX-2B (Copyright 2024 CogVideo Model Team @ Zhipu AI), CogVideoX-5B and NVIDIA SANA. These texts are provided for collection reference. Kandinsky’s [official repository](https://github.com/kandinskylab/Kandinsky-5) and pinned card identify MIT. The component files are retrieved separately, so retain the notices supplied with the exact versions you obtain. See [DiT noncommercial terms](https://creativecommons.org/licenses/by-nc/4.0/), the PixArt card’s CreativeML Open RAIL++-M link and the versioned license files at the LTX-Video pin. LTXV Open Weights 0.X covers releases starting at v0.9.6. Use the corresponding earlier license for earlier releases. The [Mochi project](https://github.com/genmoai/models) provides upstream access guidance. Confirm terms at acquisition because the pinned model card was unavailable. Check the gated Stability agreements separately for SD3 and SD3.5. Model access does not authorize repackaging the downloaded files.
+
+### Collection prerequisites
+
+No weights, tokenizers or engines are included. Obtain access from each provider, including license acceptance and authorized Hugging Face access where gated. Check [Stability AI](https://stability.ai/license), FLUX and the model cards above. Additional collection sources include [DiT 512](https://huggingface.co/facebook/DiT-XL-2-512), [PixArt-alpha](https://huggingface.co/PixArt-alpha/PixArt-XL-2-512x512), [PixArt-Sigma 512](https://huggingface.co/PixArt-alpha/PixArt-Sigma-XL-2-512-MS) and [UltraWan](https://huggingface.co/APRIL-AIGC/UltraWan). Follow the relevant licenses for model use and for NVIDIA CUDA and TensorRT. Keep credentials and local cache files outside this package.
+
+## Hardware and carbon data
+
+- Dense throughput, memory bandwidth and board power are based on the [A100](https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/a100/pdf/nvidia-a100-datasheet-us-nvidia-1758950-r4-web.pdf), [H100](https://www.nvidia.com/en-us/data-center/h100/), [AWS A10G](https://d1.awsstatic.com/product-marketing/ec2/NVIDIA_AWS_A10G_DataSheet_FINAL_02_17_2022.pdf), [L40S](https://www.nvidia.com/en-gb/data-center/l40s/) and [V100](https://images.nvidia.com/content/technologies/volta/pdf/volta-v100-datasheet-update-us-1165301-r5.pdf) specifications. The A100 PCIe 40 GB training profile uses a 250 W cap.
+- V100 collective inputs use the authors’ NCCL bus-bandwidth measurements on the PCIe training cluster, 3.2 GB/s intra-pair and 4.45 GB/s cross-socket. The separate guidance-parallel PCIe peer-to-peer range is 11.8–13.4 GB/s. These values are topology-specific.
+- Embodied allocation follows [Faiz et al., LLMCarbon](https://arxiv.org/abs/2309.14393), including the Table 3 area and capacity approach. The authors use GPU coefficients of 1.2 (V100), 1.3 (A10G interpolation), 1.6 (A100) and 1.8 (H100 and L40S) kg CO₂ per cm². CPU uses 1.0 kg/cm², DRAM 0.4 kg/GB and SSD 0.018 kg/GB. These are modeling assumptions. See `configs/ranges.json` for lifetime, allocation and PUE.
+- U.S. factors use [U.S. EPA eGRID2023, 18th edition, Revision 2 (June 12, 2025)](https://www.epa.gov/egrid/detailed-data), 2023 annual total-output CO₂ rates. Washington is in g CO₂/kWh, converted from lb CO₂/MWh by multiplying by 0.453592. Figure 3 uses the U.S. average of 373 g/kWh.
+- International lifecycle data are attributed to [Ember](https://ember-energy.org/data/electricity-data-explorer/) under [CC BY 4.0](https://ember-energy.org/creative-commons/) with [Our World in Data processing](https://ourworldindata.org/grapher/carbon-intensity-electricity). The authors selected and reformatted annual factors from Ember (2026), with processing by Our World in Data. The factors in g CO₂eq/kWh are 2023 observations for Slovenia, Japan and Taiwan and 2024 observations for Norway and Bahrain (OWID series accessed July 23, 2026). The U.S. and international emissions boundaries differ.
+- The authors transcribed the July 22, 2026 screen from [Vast.ai](https://vast.ai/terms). The repository excludes the listings, prices, screenshots and derived marketplace comparisons. The optional Table 6 command requires an independently authorized five-row input.

@@ -1,0 +1,27 @@
+{
+  "architecture_flags": {
+    "a": 1,
+    "c": 0,
+    "f": 4,
+    "joint_attn": 1,
+    "n_adaln_per_block": 2,
+    "patch_size": 2,
+    "s": 0,
+    "text_encoder_params": 4700000000,
+    "time_embed_dim": 512,
+    "vae_spatial_downsample": 8,
+    "vae_temporal_downsample": 4
+  },
+  "estimated_parameters": 1682331584,
+  "model": "CogVideoX-2B",
+  "parameter_terms": {
+    "attention_qkvo": 442368000,
+    "final_layer": 122944,
+    "mlp_ffn": 884736000,
+    "modulation_adaln": 354979840,
+    "patch_pos_embed": 124800,
+    "skip_fusion": 0,
+    "text_projection": 0
+  },
+  "reference_parameters": 1693783872
+}

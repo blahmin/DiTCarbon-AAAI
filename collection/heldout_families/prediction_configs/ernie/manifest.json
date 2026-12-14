@@ -1,0 +1,13 @@
+{
+  "model_key": "ernie",
+  "repo": "baidu/ERNIE-Image",
+  "revision": "5346b31d68c9c23758ba56ef8be5e9dc174c7f99",
+  "files": {
+    "model_index.json": "decc3611b832e90fc5fbb1307a542b4b9c75bbd8e6bd01bf61027992eaee91f1",
+    "scheduler/scheduler_config.json": "96031c39fcd4651aeaa07fa6b64262b9332967199e0b89c3a4694db127756f34",
+    "text_encoder/config.json": "447db17aa66bcd837a59394cc31b2675feb2acb3fd2742f30990f7036f7f2bef",
+    "transformer/config.json": "cd3542dbfb6259a7356380aa93ed61f793ef0f13684a36d75046eb638251652f",
+    "vae/config.json": "cc913e305a1f714ac1c076e91646fe66c8f1848d01a678a8ebed5fbd3be711d3"
+  },
+  "metadata_only": true
+}

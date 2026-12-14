@@ -1,0 +1,2 @@
+cell_id,workload_id,device,model,media,height,width,frames,steps,batch,measured_runtime_s,measured_denoiser_runtime_s,measured_energy_wh,measured_average_power_w
+primary_107,workload_107,A10G,DiT-XL/2,image,512,512,1,20,1,1.1247461090087891,1.0456380157470704,0.0770461111111111,246.6032091850807

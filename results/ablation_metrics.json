@@ -1,0 +1,147 @@
+{
+  "cell_count_per_variant": 107,
+  "scores": {
+    "compute_only": {
+      "energy": {
+        "bias_percent": -18.727996838632173,
+        "count": 107,
+        "coverage_percent": 90.65420560747664,
+        "log_rmse": 0.26794006743584015,
+        "mape_percent": 20.3009954901005,
+        "median_ape_percent": 22.28767959307062,
+        "median_half_width_factor": 1.5440887378697157
+      },
+      "runtime": {
+        "bias_percent": -11.234258451376796,
+        "count": 107,
+        "coverage_percent": 86.91588785046729,
+        "log_rmse": 0.2157657047815106,
+        "mape_percent": 16.542160306610043,
+        "median_ape_percent": 16.817301450137943,
+        "median_half_width_factor": 1.4013740919851063
+      }
+    },
+    "full": {
+      "energy": {
+        "bias_percent": -4.867358522750514,
+        "count": 107,
+        "coverage_percent": 100.0,
+        "log_rmse": 0.1395526753335505,
+        "mape_percent": 10.103779116692607,
+        "median_ape_percent": 7.932676563422714,
+        "median_half_width_factor": 1.4914642932291937
+      },
+      "runtime": {
+        "bias_percent": 2.3285603989458497,
+        "count": 107,
+        "coverage_percent": 96.26168224299066,
+        "log_rmse": 0.1601706041681679,
+        "mape_percent": 13.108758457891724,
+        "median_ape_percent": 10.174329983551056,
+        "median_half_width_factor": 1.3506110193413006
+      }
+    },
+    "no_launch": {
+      "energy": {
+        "bias_percent": -11.962897785714521,
+        "count": 107,
+        "coverage_percent": 93.45794392523365,
+        "log_rmse": 0.1968543421766752,
+        "mape_percent": 14.819893680411788,
+        "median_ape_percent": 14.465749755159463,
+        "median_half_width_factor": 1.3602735307487661
+      },
+      "runtime": {
+        "bias_percent": -10.082198057197349,
+        "count": 107,
+        "coverage_percent": 74.76635514018692,
+        "log_rmse": 0.257092455006707,
+        "mape_percent": 16.952069496326796,
+        "median_ape_percent": 15.005692747977651,
+        "median_half_width_factor": 1.2850078984383253
+      }
+    },
+    "no_wave_fill": {
+      "energy": {
+        "bias_percent": -6.113251386889422,
+        "count": 107,
+        "coverage_percent": 99.06542056074767,
+        "log_rmse": 0.1475539089258347,
+        "mape_percent": 10.681983563608041,
+        "median_ape_percent": 8.917697669542502,
+        "median_half_width_factor": 1.4932065392602323
+      },
+      "runtime": {
+        "bias_percent": 1.3357003410629396,
+        "count": 107,
+        "coverage_percent": 96.26168224299066,
+        "log_rmse": 0.16739599201692903,
+        "mape_percent": 13.472741870379936,
+        "median_ape_percent": 10.160737063706893,
+        "median_half_width_factor": 1.3509710221228417
+      }
+    },
+    "single_phase_power": {
+      "energy": {
+        "bias_percent": 1.6717826140918393,
+        "count": 107,
+        "coverage_percent": 99.06542056074767,
+        "log_rmse": 0.16345893476324544,
+        "mape_percent": 12.531645785259297,
+        "median_ape_percent": 9.581682149628424,
+        "median_half_width_factor": 1.4820748371992352
+      },
+      "runtime": {
+        "bias_percent": 2.3285603989458497,
+        "count": 107,
+        "coverage_percent": 96.26168224299066,
+        "log_rmse": 0.1601706041681679,
+        "mape_percent": 13.108758457891724,
+        "median_ape_percent": 10.174329983551056,
+        "median_half_width_factor": 1.3506110193413006
+      }
+    }
+  },
+  "table_5": [
+    {
+      "energy_coverage_percent": 100.0,
+      "energy_mape_change_points": 0.0,
+      "energy_mape_percent": 10.103779116692607,
+      "runtime_coverage_percent": 96.26168224299066,
+      "runtime_mape_percent": 13.108758457891724,
+      "variant": "full"
+    },
+    {
+      "energy_coverage_percent": 90.65420560747664,
+      "energy_mape_change_points": 10.197216373407894,
+      "energy_mape_percent": 20.3009954901005,
+      "runtime_coverage_percent": 86.91588785046729,
+      "runtime_mape_percent": 16.542160306610043,
+      "variant": "compute_only"
+    },
+    {
+      "energy_coverage_percent": 93.45794392523365,
+      "energy_mape_change_points": 4.716114563719181,
+      "energy_mape_percent": 14.819893680411788,
+      "runtime_coverage_percent": 74.76635514018692,
+      "runtime_mape_percent": 16.952069496326796,
+      "variant": "no_launch"
+    },
+    {
+      "energy_coverage_percent": 99.06542056074767,
+      "energy_mape_change_points": 0.5782044469154339,
+      "energy_mape_percent": 10.681983563608041,
+      "runtime_coverage_percent": 96.26168224299066,
+      "runtime_mape_percent": 13.472741870379936,
+      "variant": "no_wave_fill"
+    },
+    {
+      "energy_coverage_percent": 99.06542056074767,
+      "energy_mape_change_points": 2.42786666856669,
+      "energy_mape_percent": 12.531645785259297,
+      "runtime_coverage_percent": null,
+      "runtime_mape_percent": null,
+      "variant": "single_phase_power"
+    }
+  ]
+}

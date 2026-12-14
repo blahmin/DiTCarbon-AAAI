@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "campaign_name": "ditcarbon-a100-single-gpu-training",
+  "hardware": "A100-40GB-PCIe",
+  "seeds": [2000, 2001, 2002],
+  "measurement_protocol": "synchronized",
+  "workload_contract": "v100_training",
+  "warmup_steps": 40,
+  "measured_steps": 300,
+  "precision": "fp16",
+  "checkpointing": false,
+  "regime": "fsdp",
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.0001
+  },
+  "cells": [
+    {
+      "configuration_id": "b1",
+      "model": "DiT-B/2",
+      "workload": "S",
+      "nproc": 1,
+      "checkpointing": false,
+      "batch_per_gpu": 8,
+      "latent_tokens": 1024,
+      "text_tokens": 0,
+      "height": 512,
+      "width": 512,
+      "frames": 1,
+      "media": "image"
+    },
+    {
+      "configuration_id": "l1",
+      "model": "DiT-L/2",
+      "workload": "S",
+      "nproc": 1,
+      "checkpointing": false,
+      "batch_per_gpu": 8,
+      "latent_tokens": 1024,
+      "text_tokens": 0,
+      "height": 512,
+      "width": 512,
+      "frames": 1,
+      "media": "image"
+    },
+    {
+      "configuration_id": "c1",
+      "model": "CogVideoX-2B",
+      "workload": "S",
+      "nproc": 1,
+      "checkpointing": false,
+      "batch_per_gpu": 1,
+      "latent_tokens": 768,
+      "text_tokens": 226,
+      "height": 256,
+      "width": 256,
+      "frames": 8,
+      "media": "video"
+    }
+  ]
+}

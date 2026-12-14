@@ -1,0 +1,4 @@
+cell_id,workload_id,device,model,media,height,width,frames,steps,batch,measured_runtime_s,measured_denoiser_runtime_s,measured_energy_wh,measured_average_power_w
+primary_001,workload_001,A100,FLUX.1-schnell,image,1024,1024,1,25,1,11.773639011080377,11.561316353268921,0.9715814930555556,297.07836053986875
+primary_037,workload_037,H100,FLUX.1-schnell,image,1024,1024,1,25,1,4.681564601603895,4.561113441362977,0.8937607291666667,687.278484611251
+primary_078,workload_078,L40S,FLUX.1-schnell,image,1024,1024,1,25,1,13.15296671539545,12.93620915338397,1.2545324652777778,343.3686842462457

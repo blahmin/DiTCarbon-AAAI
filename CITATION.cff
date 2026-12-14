@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use DiTCarbon in your research, please cite the AAAI-27 paper below."
+title: "DiTCarbon: Predicting Runtime and Lifecycle Carbon for Diffusion Transformers"
+authors:
+  - family-names: Maravilla
+    given-names: Jon
+    affiliation: Oakland University
+    email: imaravilla@oakland.edu
+  - family-names: Kur
+    given-names: Justin
+    affiliation: Oakland University
+    email: jakur@oakland.edu
+  - family-names: Zhao
+    given-names: Kaiqi
+    affiliation: Oakland University
+    email: kaiqizhao@oakland.edu
+license:
+  - MIT
+  - CC-BY-4.0
+preferred-citation:
+  type: conference-paper
+  title: "DiTCarbon: Predicting Runtime and Lifecycle Carbon for Diffusion Transformers"
+  authors:
+    - family-names: Maravilla
+      given-names: Jon
+    - family-names: Kur
+      given-names: Justin
+    - family-names: Zhao
+      given-names: Kaiqi
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  year: 2027

@@ -1,0 +1,13 @@
+{
+  "model_key": "easyanimate",
+  "repo": "alibaba-pai/EasyAnimateV5.1-7b-zh-diffusers",
+  "revision": "f605a9340b46e725da4c1953dc891884dd694314",
+  "files": {
+    "model_index.json": "fe4b52e76f6c798822ac019e987c7e88ff4a0311d545619f3a12a679f27104cf",
+    "scheduler/scheduler_config.json": "63b6d2fa93579e383a308009bfd5ae12e61f8950017dd749302f8d54bb3520b6",
+    "text_encoder/config.json": "180b1c29376d9550a2473c28413cc0d02e5e26c1abb229884834449e45461333",
+    "transformer/config.json": "d1f9eaebeeb2a6b273ed88cf22982cb80a71fc538a01d17a221469bf67555371",
+    "vae/config.json": "bfcacde9a413faff30bfcbc09570bdc4a1103eb07183c7c91168c1103b32e56c"
+  },
+  "metadata_only": true
+}

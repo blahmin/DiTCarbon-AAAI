@@ -1,0 +1,14 @@
+{
+  "configuration_id": "fsdp_001",
+  "model": "CogVideoX-2B",
+  "workload": "S",
+  "nproc": "4",
+  "checkpointing": "false",
+  "batch_per_gpu": "1",
+  "latent_tokens": "768",
+  "text_tokens": "226",
+  "measured_step_ms": "1133.2597297941645",
+  "measured_energy_j_per_step": "337.37953125",
+  "energy_boundary": "gpu_only_nvml",
+  "collection_status": "included"
+}

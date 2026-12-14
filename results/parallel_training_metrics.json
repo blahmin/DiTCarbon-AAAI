@@ -1,0 +1,26 @@
+{
+  "ddp": {
+    "declared_premium_range_lower": 1.0,
+    "declared_premium_range_upper": 1.35,
+    "declared_range_member_count": 12,
+    "evaluation_count": 12,
+    "measured_premium_maximum": 1.2868589743589742,
+    "measured_premium_minimum": 1.0237299465240641,
+    "premium_mape_percent": 11.28960367718939,
+    "runtime_informed": true
+  },
+  "fsdp": {
+    "configuration_count": 20,
+    "description": "The training extension is evaluated on 20 measured FSDP configurations.",
+    "energy_interval_coverage_percent": 100.0,
+    "energy_interval_covered_count": 20,
+    "evaluation_design": "same-corpus evaluation",
+    "step_energy_mape_percent": 12.721971327867426
+  },
+  "multi_gpu_inference": {
+    "configuration_count": 36,
+    "covered_count": 16,
+    "mape_percent": 4.318035329838105,
+    "median_ape_percent": 2.837360631625697
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model_key": "allegro",
+  "repo": "rhymes-ai/Allegro-T2V-40x360P",
+  "revision": "e4838253f58e0b445e4c8f5cb2b052780c35089d",
+  "files": {
+    "model_index.json": "36c56a25fdc09ebfbff06589d5b4c4586bcd71e5efb39b4469ee212ab12bd060",
+    "scheduler/scheduler_config.json": "2db5e162aa3b140f9a38a1d2a72fcf440fa6ea6dcd9e70ed618e31aeccf8ab35",
+    "text_encoder/config.json": "91bf1918fe8a14000eef6256a1e3934a11f2755a8e27b9aecd61b1b6e5730038",
+    "transformer/config.json": "7e9bcd1a30f3ece97323abf9aad0aed897b2d21954372b70645aadb0739ce048",
+    "vae/config.json": "9a6dfe6f6742e58d98a35fe15156b86ca569aafe9114936746c05c6e2e00030a"
+  },
+  "metadata_only": true,
+  "upstream_sha256_before_sanitization": {
+    "text_encoder/config.json": "87f876ad44e528951d6c7ef3894741ad4025235103110c2af6e9b2b7252ede55"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "device_distribution": {
+    "A100": 23,
+    "A10G": 25,
+    "H100": 27,
+    "L40S": 26
+  },
+  "ditcarbon_interval_coverage_percent": 98.01980198019803,
+  "ditcarbon_median_multiplicative_half_width": 1.5314148331153088,
+  "eligibility": "all BF16 image configurations excluding V100",
+  "evaluation_count": 101,
+  "fold_count": 7,
+  "reference_comparison_passed": true,
+  "reference_comparison_performed": true,
+  "reference_differences": [],
+  "table_2": [
+    {
+      "energy_mape_percent": 60.44146449897014,
+      "method": "Peak/TDP",
+      "supported_cells": 101
+    },
+    {
+      "energy_mape_percent": 30.23189546726417,
+      "method": "Fixed-mu",
+      "supported_cells": 101
+    },
+    {
+      "energy_mape_percent": 29.400274926554186,
+      "method": "Ridge regression",
+      "supported_cells": 101
+    },
+    {
+      "energy_mape_percent": 19.45621279810677,
+      "method": "Energy Scaling Law",
+      "supported_cells": 101
+    },
+    {
+      "energy_mape_percent": 19.194075453825175,
+      "method": "MLCO2",
+      "supported_cells": 101
+    },
+    {
+      "energy_mape_percent": 10.8991053690333,
+      "method": "DiTCarbon",
+      "supported_cells": 101
+    }
+  ]
+}

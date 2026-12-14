@@ -1,0 +1,17 @@
+{
+  "cell_id": "primary_107",
+  "workload_id": "workload_107",
+  "device": "A10G",
+  "model": "DiT-XL/2",
+  "media": "image",
+  "height": "512",
+  "width": "512",
+  "frames": "1",
+  "steps": "20",
+  "batch": "1",
+  "measured_runtime_s": "1.1247461090087891",
+  "measured_denoiser_runtime_s": "1.0456380157470704",
+  "measured_energy_wh": "0.0770461111111111",
+  "measured_average_power_w": "246.6032091850807",
+  "collection_status": "included"
+}

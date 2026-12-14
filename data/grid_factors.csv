@@ -1,0 +1,5 @@
+country,state_or_subregion,factor_value,units,observation_year,source
+United States,Washington,120.255956,gCO2/kWh,2023,EPA eGRID2023 Revision 2
+Slovenia,,225.08,gCO2eq/kWh,2023,Ember Energy Data Explorer
+Japan,,492.45,gCO2eq/kWh,2023,Ember Energy Data Explorer
+Taiwan,,644.18,gCO2eq/kWh,2023,Ember Energy Data Explorer

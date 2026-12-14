@@ -1,0 +1,14 @@
+{
+  "display_name": "NVIDIA Tesla V100 PCIe 16GB",
+  "tensor_throughput_fp16_fp32acc_flops_per_s": 112000000000000.0,
+  "memory_bandwidth_bytes_per_s": 900000000000.0,
+  "board_power_w": 250,
+  "sm_count": 80,
+  "rt_core_count": 0,
+  "memory_type": "HBM2",
+  "rated_power_scope": "board",
+  "memory_gb": 16,
+  "chip_area_mm2": 815,
+  "cpa_kg_co2_per_cm2": 1.2,
+  "source": "NVIDIA V100 data sheet"
+}

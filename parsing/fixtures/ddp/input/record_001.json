@@ -1,0 +1,10 @@
+{
+  "configuration_id": "ddp_01",
+  "model": "DiT-B/2",
+  "workload": "L",
+  "nproc": "1",
+  "parameters": "127401984",
+  "measured_compute_ms": "291.37",
+  "measured_energy_j_per_step": "44.88",
+  "collection_status": "included"
+}

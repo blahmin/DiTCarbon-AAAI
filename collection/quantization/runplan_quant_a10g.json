@@ -1,0 +1,124 @@
+{
+  "device": "A10G",
+  "tensorrt": [
+    {
+      "cell_id": "dit512_fp16_trt",
+      "evaluation_id": "quant_035",
+      "workload": "dit512",
+      "family": "dit",
+      "model": "DiT-XL/2-512",
+      "l": 1024,
+      "steps": 20,
+      "g": 2,
+      "mode": "fp16"
+    },
+    {
+      "cell_id": "dit512_mlp_only_trt",
+      "evaluation_id": "quant_036",
+      "workload": "dit512",
+      "family": "dit",
+      "model": "DiT-XL/2-512",
+      "l": 1024,
+      "steps": 20,
+      "g": 2,
+      "mode": "mlp"
+    },
+    {
+      "cell_id": "dit512_all_linears_trt",
+      "evaluation_id": "quant_031",
+      "workload": "dit512",
+      "family": "dit",
+      "model": "DiT-XL/2-512",
+      "l": 1024,
+      "steps": 20,
+      "g": 2,
+      "mode": "linear"
+    },
+    {
+      "cell_id": "latte512_fp16_trt",
+      "evaluation_id": "quant_038",
+      "workload": "latte512",
+      "family": "latte",
+      "model": "Latte-B",
+      "l": 4096,
+      "steps": 20,
+      "g": 2,
+      "mode": "fp16"
+    },
+    {
+      "cell_id": "latte512_mlp_only_trt",
+      "evaluation_id": "quant_039",
+      "workload": "latte512",
+      "family": "latte",
+      "model": "Latte-B",
+      "l": 4096,
+      "steps": 20,
+      "g": 2,
+      "mode": "mlp"
+    },
+    {
+      "cell_id": "latte512_all_linears_trt",
+      "evaluation_id": "quant_037",
+      "workload": "latte512",
+      "family": "latte",
+      "model": "Latte-B",
+      "l": 4096,
+      "steps": 20,
+      "g": 2,
+      "mode": "linear"
+    },
+    {
+      "cell_id": "pixart512_fp16_trt",
+      "evaluation_id": "quant_041",
+      "workload": "pixart512",
+      "family": "pixart",
+      "model": "PixArt-Sigma",
+      "l": 1024,
+      "steps": 20,
+      "g": 2,
+      "mode": "fp16"
+    },
+    {
+      "cell_id": "pixart512_mlp_only_trt",
+      "evaluation_id": "quant_042",
+      "workload": "pixart512",
+      "family": "pixart",
+      "model": "PixArt-Sigma",
+      "l": 1024,
+      "steps": 20,
+      "g": 2,
+      "mode": "mlp"
+    },
+    {
+      "cell_id": "pixart512_all_linears_trt",
+      "evaluation_id": "quant_040",
+      "workload": "pixart512",
+      "family": "pixart",
+      "model": "PixArt-Sigma",
+      "l": 1024,
+      "steps": 20,
+      "g": 2,
+      "mode": "linear"
+    }
+  ],
+  "eager": {
+    "workload": "dit512",
+    "steps": 20,
+    "g": 2,
+    "l": 1024,
+    "results": {
+      "eager_w8a8": {
+        "cell_id": "dit512_eager::eager_w8a8",
+        "evaluation_id": "quant_032"
+      },
+      "fp16": {
+        "cell_id": "dit512_eager::fp16",
+        "evaluation_id": "quant_033"
+      },
+      "w8a16": {
+        "cell_id": "dit512_eager::w8a16_control",
+        "evaluation_id": "quant_034"
+      }
+    }
+  }
+}

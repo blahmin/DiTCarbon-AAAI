@@ -1,0 +1,25 @@
+{
+  "architecture_flags": {
+    "a": 0,
+    "c": 1,
+    "f": 5.833333333333333,
+    "joint_attn": 0,
+    "patch_size": 2,
+    "s": 0,
+    "text_encoder_params": 5700000000,
+    "vae_spatial_downsample": 8,
+    "vae_temporal_downsample": 4
+  },
+  "estimated_parameters": 1418036800,
+  "model": "Wan2.1-1.3B",
+  "parameter_terms": {
+    "attention_qkvo": 566231040,
+    "final_layer": 98368,
+    "mlp_ffn": 825753600,
+    "modulation_adaln": 17200128,
+    "patch_pos_embed": 99840,
+    "skip_fusion": 0,
+    "text_projection": 8653824
+  },
+  "reference_parameters": 1418996800
+}

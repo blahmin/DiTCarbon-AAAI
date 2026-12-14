@@ -1,0 +1,82 @@
+{
+  "operator_constants": {
+    "compute_dtype_bytes": 2,
+    "optimizer_state_bytes": 4,
+    "optimizer_passes": 20,
+    "optimizer_kernels": 10,
+    "cast_bytes_per_parameter": 6,
+    "backward_elementwise_multiplier": 1.5,
+    "attention_backward_multiplier": 2.5
+  },
+  "models": {
+    "CogVideoX-2B": {
+      "depth": 30,
+      "attention_heads": 30,
+      "head_dimension": 64,
+      "mlp_ratio": 4.0,
+      "adaptive_norm": true,
+      "cross_attention": false,
+      "joint_attention": true,
+      "parameters": 1693783872,
+      "media": "video",
+      "text_tokens": 226
+    },
+    "DiT-B/2": {
+      "depth": 12,
+      "attention_heads": 12,
+      "head_dimension": 64,
+      "mlp_ratio": 4.0,
+      "adaptive_norm": true,
+      "cross_attention": false,
+      "joint_attention": false,
+      "parameters": 130000000,
+      "media": "image"
+    },
+    "DiT-L/2": {
+      "depth": 24,
+      "attention_heads": 16,
+      "head_dimension": 64,
+      "mlp_ratio": 4.0,
+      "adaptive_norm": true,
+      "cross_attention": false,
+      "joint_attention": false,
+      "parameters": 458000000,
+      "media": "image"
+    },
+    "DiT-XL/2": {
+      "depth": 28,
+      "attention_heads": 16,
+      "head_dimension": 72,
+      "mlp_ratio": 4.0,
+      "adaptive_norm": true,
+      "cross_attention": false,
+      "joint_attention": false,
+      "parameters": 675000000,
+      "media": "image"
+    },
+    "PixArt-Sigma": {
+      "depth": 28,
+      "attention_heads": 16,
+      "head_dimension": 72,
+      "mlp_ratio": 4.0,
+      "adaptive_norm": false,
+      "cross_attention": true,
+      "joint_attention": false,
+      "parameters": 611000000,
+      "media": "image",
+      "text_tokens": 300
+    },
+    "Wan2.1-1.3B": {
+      "depth": 30,
+      "attention_heads": 12,
+      "head_dimension": 128,
+      "mlp_ratio": 5.833333333333333,
+      "adaptive_norm": false,
+      "cross_attention": true,
+      "joint_attention": false,
+      "parameters": 1400000000,
+      "media": "video",
+      "text_tokens": 512
+    }
+  }
+}

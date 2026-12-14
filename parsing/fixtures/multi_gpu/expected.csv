@@ -1,0 +1,3 @@
+configuration_id,arm,model,batch,nproc,height,measured_energy_j_per_output_n1,measured_energy_j_per_output_n,workload_n1_id,workload_n_id
+parallel_01,cfg,DiT-XL/2-512,1,2,512,251.23075,336.48675537109375,cfg_dit_xl_2_512_b1_n1,cfg_dit_xl_2_512_b1_n2
+parallel_02,cfg,DiT-XL/2-512,4,2,512,230.4255625,267.4412536621094,cfg_dit_xl_2_512_b4_n1,cfg_dit_xl_2_512_b4_n2

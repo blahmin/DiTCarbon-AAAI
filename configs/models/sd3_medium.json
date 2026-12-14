@@ -1,0 +1,25 @@
+{
+  "architecture_flags": {
+    "a": 1,
+    "c": 0,
+    "context_pre_only": 1,
+    "f": 4,
+    "patch_size": 2,
+    "s": 1,
+    "text_encoder_params": 4700000000,
+    "vae_spatial_downsample": 8,
+    "vae_temporal_downsample": 1
+  },
+  "estimated_parameters": 2027673664,
+  "model": "SD3-Medium",
+  "parameter_terms": {
+    "attention_qkvo": 450625536,
+    "final_layer": 98368,
+    "mlp_ffn": 887095296,
+    "modulation_adaln": 683461632,
+    "patch_pos_embed": 99840,
+    "skip_fusion": 0,
+    "text_projection": 6292992
+  },
+  "reference_parameters": 2028328000
+}

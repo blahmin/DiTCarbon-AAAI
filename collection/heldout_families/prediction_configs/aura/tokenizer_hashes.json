@@ -1,0 +1,7 @@
+{
+  "tokenizer/added_tokens.json": "ea5a91a3234f66ea642c8e672d67f0f493759a9bee6910ae304ea9b9492118b5",
+  "tokenizer/special_tokens_map.json": "d8927854091fd9c46871b2e2a077f7509f1231484e5e66edcb3026f9074f3280",
+  "tokenizer/tokenizer.json": "f6648b38637e86d7c227794f71fb036207b4fdacc760c9c03da71a3fcbe14c49",
+  "tokenizer/tokenizer.model": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+  "tokenizer/tokenizer_config.json": "fa2f9e9fd7368f824e2bf44a60761055534b5c8039f2735ad61305bef57d2853"
+}

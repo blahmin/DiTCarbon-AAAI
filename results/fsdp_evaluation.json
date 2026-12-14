@@ -1,0 +1,8 @@
+{
+  "description": "The training extension is evaluated on 20 measured FSDP configurations.",
+  "evaluation_design": "same-corpus evaluation",
+  "configuration_count": 20,
+  "step_energy_mape_percent": 12.721971327867426,
+  "energy_interval_covered_count": 20,
+  "energy_interval_coverage_percent": 100.0
+}

@@ -1,0 +1,50 @@
+{
+  "evaluation_count": 15,
+  "fitting_counts": {
+    "Energy Scaling Law": 101,
+    "Ridge-Image": 101,
+    "Ridge-ImageVideo": 131
+  },
+  "ridge_selected_alpha": {
+    "Ridge-Image": 0.01,
+    "Ridge-ImageVideo": 0.01
+  },
+  "table_3": [
+    {
+      "all_count": 0,
+      "all_mape_percent": null,
+      "image_count": 9,
+      "image_mape_percent": 19.1471918143486,
+      "method": "Energy Scaling Law",
+      "video_count": 0,
+      "video_mape_percent": null
+    },
+    {
+      "all_count": 0,
+      "all_mape_percent": null,
+      "image_count": 9,
+      "image_mape_percent": 52.66802175502366,
+      "method": "Ridge-Image",
+      "video_count": 0,
+      "video_mape_percent": null
+    },
+    {
+      "all_count": 15,
+      "all_mape_percent": 45.25830521881868,
+      "image_count": 9,
+      "image_mape_percent": 51.360888826501665,
+      "method": "Ridge-ImageVideo",
+      "video_count": 6,
+      "video_mape_percent": 36.104429807294196
+    },
+    {
+      "all_count": 15,
+      "all_mape_percent": 10.767494603825133,
+      "image_count": 9,
+      "image_mape_percent": 12.415422070218808,
+      "method": "DiTCarbon",
+      "video_count": 6,
+      "video_mape_percent": 8.295603404234624
+    }
+  ]
+}

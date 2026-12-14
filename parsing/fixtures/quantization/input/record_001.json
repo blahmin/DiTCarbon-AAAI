@@ -1,0 +1,18 @@
+{
+  "device": "A100",
+  "model": "Latte-B/2",
+  "backend": "TensorRT",
+  "batch": "1.0",
+  "g": "2.0",
+  "head_dim": "64.0",
+  "l": "4096.0",
+  "m": "0.0",
+  "measured_energy_J": "46.880725806451615",
+  "measured_runtime_s": "0.1618022346496582",
+  "recipe": "all_linears_int8",
+  "steps": "20.0",
+  "workload_key": "latteB_a10g",
+  "fused": "True",
+  "cell_id": "quant_013",
+  "collection_status": "included"
+}

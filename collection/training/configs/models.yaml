@@ -1,0 +1,154 @@
+models:
+
+  DiT-B/2:
+    family: dit
+    media: image
+    depth: 12
+    num_attention_heads: 12
+    attention_head_dim: 64        # d = 768
+    f: 4
+    s: 0
+    c: 0
+    a: 1
+    attn_type: softmax
+    patch_size: 2
+    vae_spatial_downsample: 8
+    vae_temporal_downsample: 1
+    text_tokens: 0                # class-conditional
+    params_ref: 130_000_000
+    roster: true
+
+  DiT-L/2:
+    family: dit
+    media: image
+    depth: 24
+    num_attention_heads: 16
+    attention_head_dim: 64        # d = 1024
+    f: 4
+    s: 0
+    c: 0
+    a: 1
+    attn_type: softmax
+    patch_size: 2
+    vae_spatial_downsample: 8
+    vae_temporal_downsample: 1
+    text_tokens: 0
+    params_ref: 458_000_000
+    roster: true
+
+  DiT-XL/2:
+    family: dit
+    media: image
+    depth: 28
+    num_attention_heads: 16
+    attention_head_dim: 72        # d = 1152
+    f: 4
+    s: 0
+    c: 0
+    a: 1
+    attn_type: softmax
+    patch_size: 2
+    vae_spatial_downsample: 8
+    vae_temporal_downsample: 1
+    text_tokens: 0
+    params_ref: 675_000_000
+    roster: true
+
+  PixArt-Sigma:
+    family: pixart
+    media: image
+    depth: 28
+    num_attention_heads: 16
+    attention_head_dim: 72        # d = 1152
+    f: 4
+    s: 0
+    c: 1
+    a: 0
+    attn_type: softmax
+    patch_size: 2
+    vae_spatial_downsample: 8
+    vae_temporal_downsample: 1
+    text_tokens: 300              # T5 context (Sigma)
+    text_encoder_params: 4_700_000_000   # T5-XXL (cached; not trained here)
+    params_ref: 611_000_000
+    roster: true
+
+  CogVideoX-2B:
+    family: cogvideox
+    media: video
+    depth: 30
+    num_attention_heads: 30
+    attention_head_dim: 64        # d = 1920
+    f: 4
+    s: 0
+    c: 0
+    a: 1
+    joint_attn: 1                 # joint attention over (l+m)
+    time_embed_dim: 512
+    n_adaln_per_block: 2
+    attn_type: joint
+    patch_size: 2
+    vae_spatial_downsample: 8     # block_out_channels (4 entries -> 3 stages = 2^3) [src: THUDM/CogVideoX-2b vae/config.json]
+    vae_temporal_downsample: 4    # temporal_compression_ratio: 4 [src: THUDM/CogVideoX-2b vae/config.json]
+    text_tokens: 226              # [src: THUDM/CogVideoX-2b]
+    text_encoder_params: 4_700_000_000   # T5-XXL (cached; not trained here)
+    params_ref: 1_693_783_872     # transformer parameter count
+    roster: true
+    sources:
+      transformer: THUDM/CogVideoX-2b transformer/config.json
+      vae: THUDM/CogVideoX-2b vae/config.json
+
+  Wan2.1-1.3B:
+    family: wan
+    media: video
+    depth: 30                     # num_layers [src: config.json]
+    num_attention_heads: 12       # [src: config.json]
+    attention_head_dim: 128       # d = 1536 (1536/12) [src: config.json]
+    f: 5.83                       # ffn_dim 8960 / dim 1536 [src: config.json]
+    ffn_dim: 8960                 # [src: config.json]
+    s: 0
+    c: 1                          # explicit per-block cross-attention to umT5-XXL [src: Wan README]
+    a: 0                          # per-block scale_shift_table modulation (table, not Linear(t,6d) projection) [src: Wan repo]
+    attn_type: full3d             # video DiT spatiotemporal self-attention [src: Wan README]
+    qk_norm: true                 # enabled in official Wan2.1 runtime configuration
+    cross_attn_norm: true         # enabled in official Wan2.1 runtime configuration
+    patch_size: 2                 # spatial (h,w)=(2,2) [src: Wan repo runtime config]
+    patch_size_temporal: 1        # (t,h,w) = (1,2,2) [src: Wan repo runtime config]
+    vae_spatial_downsample: 8     # (h,w)=8 [src: Wan repo runtime config]
+    vae_temporal_downsample: 4    # t=4 [src: Wan repo runtime config]
+    latent_channels: 16           # in/out_channels [src: config.json]
+    text_tokens: 512              # text_len 512, umT5-XXL [src: config.json]
+    text_encoder_params: 5_700_000_000   # umT5-XXL (cached; not trained here)
+    params_ref: 1_400_000_000     # config.json-derived denoiser count (README rounds to 1.3B)
+    params_from_ref: true         # analytic default assumes integer f; use config-derived count for f=5.83
+    roster: true
+    sources:
+      transformer: Wan-AI/Wan2.1-T2V-1.3B config.json
+      readme: Wan2.1 official README / repo runtime config
+
+  Latte-S:
+    family: latte
+    media: video
+    depth: 12                     # total blocks = 6 spatial + 6 temporal (6 pairs)
+    num_attention_heads: 6
+    attention_head_dim: 64        # d = 384
+    f: 4                          # mlp_ratio 4.0
+    s: 0
+    c: 0
+    a: 1
+    joint_attn: 0
+    time_embed_dim: 384
+    attn_type: latte_factorized
+    patch_size: 2
+    vae_spatial_downsample: 8
+    vae_temporal_downsample: 1    # 2D per-frame VAE (no temporal compression)
+    text_tokens: 0                # class/unconditional video DiT: no text stream
+    latte_token_split:
+      768: [3, 256]               # video-S
+      4096: [16, 256]             # video-M = paper-native Latte/2 (256², 16-frame)
+    params_ref: 32_480_000        # Latte paper Table 1 / models/latte.py
+    params_from_ref: true         # use published parameter count
+    roster: true
+    sources:
+      repo: Vchitect/Latte models/latte.py Latte_S_2 (depth12/hidden384/heads6/patch2/mlp4)
+      paper: arXiv 2401.03048 Table 1 (Latte-S = 12/384/6/32.48M)

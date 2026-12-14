@@ -1,0 +1,30 @@
+regime:
+  main: fsdp
+  fsdp:
+    sharding_strategy: FULL_SHARD   # ZeRO-3: param all-gather (fwd + bwd) + grad reduce-scatter
+    mixed_precision: fp16           # param/reduce/buffer dtype
+    optimizer: adamw
+    wrap_granularity: transformer_block  # one FSDP unit per transformer block
+    backward_prefetch: BACKWARD_PRE
+    forward_prefetch: false
+    limit_all_gathers: true
+    use_orig_params: true
+    cpu_offload: false
+  ddp:
+    optimizer: adamw
+    mixed_precision: fp16
+    gradient_as_bucket_view: true
+
+dtypes:
+  param_bytes: 2                    # fp16 parameters
+  grad_reduce_bytes: 2              # fp16 gradient reduce-scatter (FSDP fp16 MP)
+  master_param_bytes: 4             # fp32 master copy (AdamW mixed precision)
+  optimizer_state_bytes_per_param: 8  # AdamW exp_avg(4) + exp_avg_sq(4), fp32
+
+memory:
+  activation_bytes_per_token_dim_layer: [8.0, 16.0]
+  attention_sdpa_bytes_per_token_dim_layer: [10.0, 24.0]
+  allgather_units_resident: 2        # FSDP keeps ~current+prefetched unit gathered
+  checkpointing_activation_factor: [0.10, 0.30]      # fraction of full activations retained when checkpointing is enabled
+  workspace_overhead_bytes: 1.5e9    # cuDNN/cuBLAS workspace + fragmentation pad
+  cuda_context_bytes: 0.8e9          # driver/context resident footprint
